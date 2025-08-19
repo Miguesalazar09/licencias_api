@@ -1,0 +1,35 @@
+# Ignorar archivos de desarrollo y sistema
+.git
+.gitignore
+README.md
+.env
+.env.example
+
+# Ignorar archivos de Docker
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# Ignorar archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Ignorar logs
+*.log
+
+# Ignorar archivos temporales
+*.tmp
+*.temp
+
+# Ignorar archivos de editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Ignorar node_modules si los hubiera
+node_modules/
+
+# Ignorar archivos de cache de Composer
+/vendor/
+composer.lock

@@ -1,0 +1,4243 @@
+[
+    {
+        "id": 1,
+        "question": "Según la Organización Mundial de la Salud, la siguiente problemática es categorizada como “pandemia” ya que constituye la décima causa de muerte en todo el mundo.",
+        "options": [
+            "A. Verdadero.",
+            "B. Falso."
+        ],
+        "answer": "A. Verdadero.",
+        "image": "images\/imagen-1.png"
+    },
+    {
+        "id": 2,
+        "question": "Según las últimas estadísticas del Observatorio Vial de la Ciudad de Bs. As., ¿cuál es el rango etario con mayor número de víctimas lesionadas y fatales en siniestros viales?",
+        "options": [
+            "A. Niños menores de 15 años.",
+            "B. Jóvenes y adultos de 15 a 34 años.",
+            "C. Adultos mayores de 35 años."
+        ],
+        "answer": "B. Jóvenes y adultos de 15 a 34 años.",
+        "image": ""
+    },
+    {
+        "id": 3,
+        "question": "Según las últimas estadísticas del Observatorio Vial de la Ciudad de Bs. As., la tasa más alta de víctimas fatales como consecuencia de incidentes de tránsito (luego de los peatones) son los usuarios de:",
+        "options": [
+            "A. Opción A.",
+            "B. Opción B.",
+            "C. Opción C."
+        ],
+        "answer": "B. Opción B.",
+        "image": "images\/imagen-2.png"
+    },
+    {
+        "id": 4,
+        "question": "La Organización Mundial de la Salud manifiesta que el riesgo en la vía pública surge como resultado de diversos factores, ¿cuáles son?",
+        "options": [
+            "A. Vehicular y Ambiental.",
+            "B. Humano y Vehicular.",
+            "C. Humano, Vehicular y Ambiental."
+        ],
+        "answer": "C. Humano, Vehicular y Ambiental.",
+        "image": "images\/imagen-2.png"
+    },
+    {
+        "id": 5,
+        "question": "¿A qué factor se deben la mayoría de los siniestros viales?",
+        "options": [
+            "A. Al humano.",
+            "B. Al vehicular.",
+            "Al ambiental."
+        ],
+        "answer": "A. Al humano.",
+        "image": ""
+    },
+    {
+        "id": 6,
+        "question": "A fin de aumentar la propia seguridad y la de los demás, ¿a qué se debería poner atención durante la circulación?",
+        "options": [
+            "A. Al estado del pavimento y al clima, en especial.",
+            "B. A las condiciones en que se encuentran: el automóvil, la infraestructura vial, las condiciones climáticas y el conductor.",
+            "C. Humano, Vehicular y Ambiental."
+        ],
+        "answer": "B. A las condiciones en que se encuentran: el automóvil, la infraestructura vial, las condiciones climáticas y el conductor.",
+        "image": ""
+    },
+    {
+        "id": 7,
+        "question": "El factor ambiental es el principal factor de riesgo ya que las colisiones, en su mayoría, se deben a las condiciones meteorológicas o del camino",
+        "options": [
+            "A. Verdadero.",
+            "B. Falso."
+        ],
+        "answer": "B. Falso.",
+        "image": ""
+    },
+    {
+        "id": 8,
+        "question": "Por lo general, las fallas mecánicas se deben a conductas negligentes por parte de los propietarios de los vehículos, que no se ocupan de la verificación del estado de su automóvil",
+        "options": [
+            "A. Verdadero.",
+            "B. Falso."
+        ],
+        "answer": "A. Verdadero.",
+        "image": ""
+    },
+    {
+        "id": 9,
+        "question": "¿A qué se denomina incidente de tránsito o incidente vial?",
+        "options": [
+            "A. Hecho que puede ser evitado, en el cual se produce daño a persona o cosa, en ocasión de circulación en la vía pública.",
+            "B. Hecho impredecible e inevitable en ocasión de circulación en la vía pública.",
+            "C. Hecho, evitable o no, que involucra daños a terceros."
+        ],
+        "answer": "A. Hecho que puede ser evitado, en el cual se produce daño a persona o cosa, en ocasión de circulación en la vía pública.",
+        "image": ""
+    },
+    {
+        "id": 10,
+        "question": "¿De qué se trata el “Programa Visión Cero” creado en 1997 en Suecia?",
+        "options": [
+            "A. Principio ético que establece que no debería existir ningún vehículo particular circulando por calles, ni avenidas urbanas; ya que",
+            "son los causantes de las víctimas fatales en siniestros de tránsito.",
+            "B. Principio ético que establece que nadie debería morir ni sufrir lesiones permanentes en siniestros de tránsito.",
+            "C. Principio ético que busca mejorar la velocidad en el tránsito, al no encontrarse con imprevistos en la vía."
+        ],
+        "answer": "B. Principio ético que establece que nadie debería morir ni sufrir lesiones permanentes en siniestros de tránsito.",
+        "image": "images\/imagen-2.png"
+    },
+    {
+        "id": 11,
+        "question": "“Cada usuario de la vía pública es responsable de una parte del tránsito.” ¿Es correcta ésta premisa?",
+        "options": [
+            "A. No, porque los que tienen responsabilidad son aquellos que conducen cualquier tipo de vehículo.",
+            "B. No, la responsabilidad la asumen aquellos que obtienen una licencia de conducir.",
+            "C. Sí, porque se está obligado a no causar peligro ni entorpecer la circulación."
+        ],
+        "answer": "C. Sí, porque se está obligado a no causar peligro ni entorpecer la circulación.",
+        "image": ""
+    },
+    {
+        "id": 12,
+        "question": "“Como usuarios de la vía pública estamos obligados a no entorpecer injustificadamente la circulación y a no causar peligro, perjuicios o molestias innecesarias a las personas o daños a los bienes.” ¿Es correcta esta premisa?",
+        "options": [
+            "A. Sí, independientemente del tipo de movilidad elegido.",
+            "B. No, los peatones son usuarios de la vía pública y no están obligados.",
+            "C. Sí pero sólo si estamos conduciendo un vehículo."
+        ],
+        "answer": "A. Sí, independientemente del tipo de movilidad elegido.",
+        "image": "https:\/\/www.argentina.gob.ar\/sites\/default\/files\/2023-10\/obligacion.jpg"
+    },
+    {
+        "id": 13,
+        "question": "Además de provocar víctimas fatales o lesionados graves, ¿qué otras consecuencias puede generar un siniestro de tránsito?",
+        "options": [
+            "A. Daños materiales, costos sanitarios y administrativos.",
+            "B. Daños materiales y costos sanitarios.",
+            "C. Sólo daños materiales."
+        ],
+        "answer": "A. Daños materiales, costos sanitarios y administrativos.",
+        "image": "https:\/\/www.argentina.gob.ar\/sites\/default\/files\/2023-10\/consecuencias.jpg"
+    },
+    {
+        "id": 14,
+        "question": "Todo usuario de la vía pública debe, como premisa básica…",
+        "options": [
+            "A. Asumir la obligación de no entorpecer la circulación y no causar peligro, perjuicios o molestias innecesarias a las personas o daños a los bienes.",
+            "B. Acreditar experiencia de manejo en vehículos por más de un año.",
+            "C. Concurrir a cursos de actualización en temática vial, con una frecuencia no mayor a seis meses."
+        ],
+        "answer": "A. Asumir la obligación de no entorpecer la circulación y no causar peligro, perjuicios o molestias innecesarias a las personas o daños a los bienes.",
+        "image": "https:\/\/www.argentina.gob.ar\/sites\/default\/files\/2023-10\/obligacion.jpg"
+    },
+    {
+        "id": 15,
+        "question": "Los ciclistas no están obligados a respetar todas las normas de tránsito, ya que no utilizan un vehículo que genera altas velocidades.",
+        "options": [
+            "A. Verdadero.",
+            "B. Falso."
+        ],
+        "answer": "B. Falso.",
+        "image": ""
+    },
+    {
+        "id": 16,
+        "question": "¿Qué Ley rige al momento de circular por la Ciudad de Buenos Aires?",
+        "options": [
+            "A. La Ley Nacional N° 24.449.",
+            "B. La Ley de la Ciudad N° 2.148.",
+            "Ambas respuestas, la A y la B, son correctas."
+        ],
+        "answer": "Ambas respuestas, la A y la B, son correctas.",
+        "image": ""
+    },
+    {
+        "id": 17,
+        "question": "¿A qué se denomina Movilidad Sustentable?",
+        "options": [
+            "A. Forma de trasladarnos de manera más efectiva, priorizando el uso del vehículo particular.",
+            "B. Forma de trasladarnos de manera más rápida, independientemente del tipo de movilidad elegida.",
+            "C. Forma de trasladarnos de manera rápida, segura y ordenada; haciendo hincapié en los peatones y ciclistas y contribuyendo a una mejor calidad ambiental."
+        ],
+        "answer": "C. Forma de trasladarnos de manera rápida, segura y ordenada; haciendo hincapié en los peatones y ciclistas y contribuyendo a una mejor calidad ambiental.",
+        "image": "https:\/\/www.argentina.gob.ar\/sites\/default\/files\/2023-10\/movilidad_sustentable.jpg"
+    },
+    {
+        "id": 18,
+        "question": "¿Cuáles son los dos principios básicos de todo sistema de tránsito en el mundo?",
+        "options": [
+            "A. Velocidad y confort.",
+            "B. Fluidez y seguridad.",
+            "C. Comodidad y Agilidad."
+        ],
+        "answer": "B. Fluidez y seguridad.",
+        "image": "https:\/\/www.argentina.gob.ar\/sites\/default\/files\/2023-10\/principios_basicos.jpg"
+    },
+    {
+        "id": 19,
+        "question": "Indique cuál es la premisa correcta:",
+        "options": [
+            "A. Al tener más alternativas de movilidad no motorizada, como el uso de bicicleta, mayor es la probabilidad de siniestralidad.",
+            "B. Al disminuir la cantidad de vehículos particulares, mayor es la probabilidad de siniestralidad.",
+            "C. A mayor cantidad de vehículos motorizados, mayor probabilidad de siniestralidad."
+        ],
+        "answer": "C. A mayor cantidad de vehículos motorizados, mayor probabilidad de siniestralidad.",
+        "image": "https:\/\/www.argentina.gob.ar\/sites\/default\/files\/2023-10\/probabilidad_siniestralidad.jpg"
+    },
+    {
+        "id": 20,
+        "question": "Indique cuál de las siguientes situaciones conlleva mayor probabilidad de siniestralidad",
+        "options": [
+            "A. Opción A.",
+            "B. Opción B.",
+            "C. Ambas respuestas, A y B, son correctas."
+        ],
+        "answer": "B. Opción B.",
+        "image": "images\/mayor-probabilidad-siniestralidad.png"
+    },
+    {
+        "id": 21,
+        "question": "Indique cuál de las siguientes situaciones conlleva mayor probabilidad de siniestralidad",
+        "options": [
+            "A. Opción A.",
+            "B. Opción B.",
+            "C. Es indistinto."
+        ],
+        "answer": "A. Opción A.",
+        "image": "images\/imagen-497.png"
+    },
+    {
+        "id": 22,
+        "question": "Indique cuál es la premisa correcta:",
+        "options": [
+            "A. A menor cantidad de vehículos, mayor probabilidad de siniestralidad.",
+            "B. A mayor cantidad de vehículos, menor probabilidad de siniestralidad.",
+            "C. A menor cantidad de vehículos, menor probabilidad de siniestralidad."
+        ],
+        "answer": "C. A menor cantidad de vehículos, menor probabilidad de siniestralidad.",
+        "image": ""
+    },
+    {
+        "id": 23,
+        "question": "¿Cuál de las siguientes opciones representa a los usuarios de la vía, ordenados de más a menos vulnerable?",
+        "options": [
+            "A. Camión - Colectivo - Moto - Ciclista - Peatón - Taxi\/Automóvil.",
+            "B. Peatón - Ciclista - Moto - Colectivo - Taxi\/Automóvil - Camión.",
+            "C. Peatón - Ciclista - Colectivo - Moto - Taxi\/Automóvil - Camión."
+        ],
+        "answer": "B. Peatón - Ciclista - Moto - Colectivo - Taxi\/Automóvil - Camión.",
+        "image": "https:\/\/www.argentina.gob.ar\/sites\/default\/files\/2023-10\/usuarios_via.jpg"
+    },
+    {
+        "id": 24,
+        "question": "¿A qué medio de transporte corresponden todos los siguientes beneficios: ecológico, saludable, económico y rápido?",
+        "options": [
+            "A. Opción A.",
+            "B. Opción B.",
+            "C. Opción C."
+        ],
+        "answer": "A. Opción A.",
+        "image": "images\/transporte-ecologico.png"
+    },
+    {
+        "id": 25,
+        "question": "¿Es aconsejable circular en bicicleta de esta manera?",
+        "options": [
+            "A. Sí, porque está conduciendo correctamente.",
+            "B. No, ya que utilizar auriculares es un factor de distracción que impide conectarse con lo que sucede alrededor.",
+            "C. Sí, ya que tiene las medidas de seguridad necesarias y el uso de los auriculares permite mejorar la calidad del viaje."
+        ],
+        "answer": "B. No, ya que utilizar auriculares es un factor de distracción que impide conectarse con lo que sucede alrededor.",
+        "image": "https:\/\/www.argentina.gob.ar\/sites\/default\/files\/2023-10\/auriculares.jpg"
+    },
+    {
+        "id": 26,
+        "question": "En cuanto a su indumentaria, ¿cuál de los dos ciclistas presenta menor riesgo de sufrir un siniestro vial?",
+        "options": [
+            "A. La opción A, ya que al tener ropa clara es más visible.",
+            "B. Opción B, ya que al tener ropa oscura no genera distracciones en los demás conductores.",
+            "C. Ambas opciones presentan el mismo riesgo por igual."
+        ],
+        "answer": "A. La opción A, ya que al tener ropa clara es más visible.",
+        "image": "https:\/\/www.argentina.gob.ar\/sites\/default\/files\/2023-10\/indumentaria.jpg"
+    },
+    {
+        "id": 27,
+        "question": "¿Qué consecuencias tiene conducir habiendo dormido pocas horas previamente?",
+        "options": [
+            "A. Reduce la capacidad de reacción y el estado de alerta.",
+            "B. Predispone a tomar malas decisiones, poniendo en riesgo la vida.",
+            "C. Ambas respuestas, la A y la B, son correctas."
+        ],
+        "answer": "C. Ambas respuestas, la A y la B, son correctas.",
+        "image": ""
+    },
+    {
+        "id": 28,
+        "question": "Para evitar o retrasar la aparición de la fatiga, es aconsejable que el conductor:",
+        "options": [
+            "A. Escuche música a alto volúmen.",
+            "B. Mantenga el interior del vehículo a una temperatura superior a 25 °C.",
+            "C. Mantenga bien ventilado el interior del vehículo."
+        ],
+        "answer": "C. Mantenga bien ventilado el interior del vehículo.",
+        "image": ""
+    },
+    {
+        "id": 29,
+        "question": "¿Puede afectar negativamente la conducción, si el acompañante comienza una discusión con el conductor o con otra persona de la vía pública?",
+        "options": [
+            "A. Sólo si es con el conductor. Si la discusión es con otra persona, lo mantiene en alerta ya que la tensión evita la somnolencia.",
+            "B. Sí, puede entorpecer su capacidad de atención al contexto, ya que las discusiones generan un estado de estrés.",
+            "C. No genera ningún efecto, siempre y cuando el conductor esté en condiciones legales para conducir."
+        ],
+        "answer": "B. Sí, puede entorpecer su capacidad de atención al contexto, ya que las discusiones generan un estado de estrés.",
+        "image": ""
+    },
+    {
+        "id": 30,
+        "question": "Bajo los efectos del estrés, la conducción se vuelve:",
+        "options": [
+            "A. Más temeraria.",
+            "B. Menos segura.",
+            "C. Ambas respuestas, A y B, son correctas."
+        ],
+        "answer": "C. Ambas respuestas, A y B, son correctas.",
+        "image": ""
+    },
+    {
+        "id": 31,
+        "question": "El estrés no necesariamente puede alterar las capacidades para conducir de manera segura.",
+        "options": [
+            "A. Verdadero.",
+            "B. Falso."
+        ],
+        "answer": "B. Falso.",
+        "image": ""
+    },
+    {
+        "id": 32,
+        "question": "¿Cuál es el tiempo promedio de reacción de un conductor desde que percibe un peligro hasta que acciona el freno?",
+        "options": [
+            "A. Aproximadamente 1 segundo.",
+            "B. Entre 2 y 3 segundos.",
+            "C. Es inmediato, no transcurre tiempo entre estas acciones."
+        ],
+        "answer": "A. Aproximadamente 1 segundo.",
+        "image": ""
+    },
+    {
+        "id": 33,
+        "question": "Durante esta situación, ¿es riesgoso que el conductor utilice el teléfono celular?",
+        "options": [
+            "A. No, ya que no hay otros vehículos junto a él.",
+            "B. Sí, ya que a pesar de estar detenido, está en la vía de circulación y su atención no está dirigida al contexto.",
+            "C. No, ya que el vehículo no está en movimiento."
+        ],
+        "answer": "B. Sí, ya que a pesar de estar detenido, está en la vía de circulación y su atención no está dirigida al contexto.",
+        "image": ""
+    },
+    {
+        "id": 34,
+        "question": "¿Cuál de estos sistemas de comunicación telefónica no es considerado riesgoso al momento de conducir un vehículo?",
+        "options": [
+            "A. Ya que al utilizar un sólo auricular la audición no se encuentra afectada.",
+            "B. Ya que al activar el manos libres las manos quedan disponibles para la conducción.",
+            "C. Ambos sistemas son riesgosos."
+        ],
+        "answer": "C. Ambos sistemas son riesgosos.",
+        "image": "images\/distraccion-celular-manoslibres.png"
+    },
+    {
+        "id": 35,
+        "question": "La siguiente acción del conductor, ¿es considerada un factor de riesgo?",
+        "options": [
+            "A. No, ya que el conductor no está utilizando sus manos para mantener una comunicación telefónica.",
+            "B. Sí, sólo cuando circula a altas velocidades.",
+            "C. Sí, porque interfiere en su atención al contexto."
+        ],
+        "answer": "C. Sí, porque interfiere en su atención al contexto.",
+        "image": "images\/distraccion-auriculares.png"
+    },
+    {
+        "id": 36,
+        "question": "La siguiente acción del conductor es riesgosa porque:",
+        "options": [
+            "A. Disminuye su capacidad atencional, limita el sentido de la audición, reduce la capacidad de reacción y aumenta el tiempo necesario para responder ante un estímulo.",
+            "B. El conductor debe mantener ambas manos comprometidas en la acción de conducir y al manipularlo, reduciría su capacidad para maniobrar.",
+            "C. Ambas respuestas, la A y la B, son correctas."
+        ],
+        "answer": "C. Ambas respuestas, la A y la B, son correctas.",
+        "image": "images\/distraccion-celular.png"
+    },
+    {
+        "id": 37,
+        "question": "¿Se encuentra prohibida la acción de la persona señalada con el círculo rojo?",
+        "options": [
+            "A. Sí, porque se encuentra en el asiento delantero.",
+            "B. No, porque la prohibición del uso de telefonía celular alcanza sólo al conductor del vehículo.",
+            "C. Sí, su uso se encuentra prohibido para todos los ocupantes del vehículo."
+        ],
+        "answer": "B. No, porque la prohibición del uso de telefonía celular alcanza sólo al conductor del vehículo.",
+        "image": ""
+    },
+    {
+        "id": 38,
+        "question": "Si un conductor necesita realizar una llamada de urgencia con el teléfono celular, ¿qué debe hacer para no generar una situación de riesgo en la vía pública?",
+        "options": [
+            "A. Colocar balizas y detenerse en un lugar donde esté permitido.",
+            "B. Ocupar el carril derecho, para circular a baja velocidad, y utilizar las balizas.",
+            "C. Al tratarse de una llamada de urgencia, no importa donde se realice."
+        ],
+        "answer": "A. Colocar balizas y detenerse en un lugar donde esté permitido.",
+        "image": ""
+    },
+    {
+        "id": 39,
+        "question": "La presente conducta, ¿es riesgosa al momento de conducir?",
+        "options": [
+            "A. Sí, porque es considerado un factor de distracción.",
+            "B. Únicamente si se circula a altas velocidades.",
+            "C. Al contrario, ayuda a mantener la atención en la conducción."
+        ],
+        "answer": "A. Sí, porque es considerado un factor de distracción.",
+        "image": "images\/distraccion-c.png"
+    },
+    {
+        "id": 40,
+        "question": "La acción que se presenta en la imagen es considerada riesgosa para la conducción de un vehículo.",
+        "options": [
+            "A. Verdadero.",
+            "B. Falso."
+        ],
+        "answer": "A. Verdadero.",
+        "image": ""
+    },
+    {
+        "id": 41,
+        "question": "La acción que realiza el conductor en la imagen es riesgosa para la conducción.",
+        "options": [
+            "A. Verdadero.",
+            "B. Falso."
+        ],
+        "answer": "A. Verdadero.",
+        "image": "images\/distraccion-mate.png"
+    },
+    {
+        "id": 42,
+        "question": "¿Cuáles de las siguientes acciones son consideradas factores de distracción cuando se conduce un vehículo?",
+        "options": [
+            "A. Las opciones A, B y C.",
+            "B. Las opciones A y C.",
+            "C. Las opciones B y C."
+        ],
+        "answer": "A. Las opciones A, B y C.",
+        "image": ""
+    },
+    {
+        "id": 43,
+        "question": "Indique el orden de prioridad normativo que debe respetar (de mayor a menor jerarquía):",
+        "options": [
+            "A. Normas legales de carácter general; Señalización; Indicaciones de la autoridad competente",
+            "B. Indicaciones de la autoridad competente; Señalización; Normas legales de carácter general.",
+            "C. Señalización; Normas legales de carácter general; Indicaciones de la autoridad competente."
+        ],
+        "answer": "B. Indicaciones de la autoridad competente; Señalización; Normas legales de carácter general.",
+        "image": ""
+    },
+    {
+        "id": 44,
+        "question": "Si al llegar a un cruce se presentan estas 3 señales, ¿cuál de ellas tiene prioridad normativa por sobre las demás?",
+        "options": [
+            "A. La opción A.",
+            "B. La opción B.",
+            "C. La opción C."
+        ],
+        "answer": "C. La opción C.",
+        "image": ""
+    },
+    {
+        "id": 45,
+        "question": "Como conductor, ¿qué debe realizar frente a la siguiente situación?",
+        "options": [
+            "A. Avanzar porque la luz verde del semáforo lo habilita.",
+            "B. Detenerse y esperar a la indicación del agente de tránsito para avanzar.",
+            "C. Avanzar sólo si no pasan vehículos en la intersección."
+        ],
+        "answer": "B. Detenerse y esperar a la indicación del agente de tránsito para avanzar.",
+        "image": ""
+    },
+    {
+        "id": 46,
+        "question": "¿Qué está indicando el agente de tránsito al realizar esta señal a un conductor?",
+        "options": [
+            "A. Que circule con precaución.",
+            "B. Que detenga el vehículo.",
+            "C. Que continúe avanzando."
+        ],
+        "answer": "B. Que detenga el vehículo.",
+        "image": "images\/detenga-vehiculo.png"
+    },
+    {
+        "id": 47,
+        "question": "Los Agentes de Tránsito pueden proceder a la detención de un vehículo únicamente con la presencia de personal policial.",
+        "options": [
+            "A. Verdadero.",
+            "B. Falso."
+        ],
+        "answer": "B. Falso.",
+        "image": ""
+    },
+    {
+        "id": 48,
+        "question": "Si al circular por una vía y la persona señalada le indica detenerse, ¿está obligado usted a obedecer?",
+        "options": [
+            "A. Sí, porque al ser personal de obra está autorizado a regular el paso de vehículos en el tramo donde están trabajando.",
+            "B. Sólo si se percibe una situación riesgosa ya que el personal de obra no tiene la autoridad legal para realizar dicha indicación.",
+            "C. No, porque no tiene autoridad ya que la Ley sólo delega dicha función a los agentes de tránsito."
+        ],
+        "answer": "A. Sí, porque al ser personal de obra está autorizado a regular el paso de vehículos en el tramo donde están trabajando.",
+        "image": ""
+    },
+    {
+        "id": 49,
+        "question": "Si se encuentra en esta situación y el personal ferroviario le indica que avance, ¿qué debe hacer?",
+        "options": [
+            "A. Avanzar porque el personal ferroviario está autorizado a regular el paso de vehículos.",
+            "B. Detenerme y esperar hasta que la barrera se levante porque el personal ferroviario no tiene la autoridad legal para realizar dicha indicación.",
+            "C. Detenerme y esperar hasta que la barrera se levante, salvo que la indicación sea realizada por un agente de tránsito ya que es la única autoridad competente."
+        ],
+        "answer": "A. Avanzar porque el personal ferroviario está autorizado a regular el paso de vehículos.",
+        "image": ""
+    },
+    {
+        "id": 50,
+        "question": "¿Qué indican las señales transitorias naranjas ubicadas en la calzada de la presente imagen?",
+        "options": [
+            "A. Refuerzan el significado de las líneas discontinuas del carril porque es una zona peligrosa.",
+            "B. Nada, no son señales de circulación y es ilegal su colocación.",
+            "C. La prohibición de sobrepasar la línea imaginaria que las une."
+        ],
+        "answer": "C. La prohibición de sobrepasar la línea imaginaria que las une.",
+        "image": ""
+    },
+    {
+        "id": 51,
+        "question": "Las señales transitorias señalizan la ejecución de trabajos de construcción y mantenimiento en la vía, o en zonas próximas a las mismas:",
+        "options": [
+            "A. Verdadero.",
+            "B. Falso."
+        ],
+        "answer": "A. Verdadero.",
+        "image": ""
+    },
+    {
+        "id": 52,
+        "question": "La señalización transitoria se encuentra como prioridad normativa sobre los semáforos, si es que modifica el régimen normal de uso de la vía.",
+        "options": [
+            "A. Verdadero.",
+            "B. Falso."
+        ],
+        "answer": "A. Verdadero.",
+        "image": ""
+    },
+    {
+        "id": 53,
+        "question": "¿Qué tipo de señal es la siguiente imagen?",
+        "options": [
+            "A. Reglamentaria.",
+            "B. Transitoria.",
+            "C. Informativa."
+        ],
+        "answer": "B. Transitoria.",
+        "image": ""
+    },
+    {
+        "id": 54,
+        "question": "Si al conducir un vehículo se encuentra en una intersección con esta señalización intermitente, ¿qué actitud debe tomar?",
+        "options": [
+            "A. Tengo la obligación de detener la marcha y cuando no haya más vehículos circulando por la arteria que cruza, puedo reiniciarla.",
+            "B. Al tener prioridad, debo atravesarla rápidamente para no obstaculizar la vía.",
+            "C. Efectuar el cruce con máxima precaución."
+        ],
+        "answer": "C. Efectuar el cruce con máxima precaución.",
+        "image": "images\/naranja-intermitente.png"
+    },
+    {
+        "id": 55,
+        "question": "Si al conducir un vehículo se encuentra en una intersección con esta señalización intermitente, ¿qué actitud debe tomar?",
+        "options": [
+            "A. Detener la marcha y realizar el cruce cuando se tenga la certeza de que no existe riesgo alguno.",
+            "B. Al tener prioridad, debo atravesarla rápidamente para no obstaculizar la vía.",
+            "C. Extremar precauciones al cruzar sin la necesidad de detenerme."
+        ],
+        "answer": "A. Detener la marcha y realizar el cruce cuando se tenga la certeza de que no existe riesgo alguno.",
+        "image": "images\/roja-intermitente.png"
+    },
+    {
+        "id": 56,
+        "question": "Frente a esta situación, ¿qué debe hacer el conductor del vehículo señalado con el círculo rojo?",
+        "options": [
+            "A. Avanzar si es que el vehículo que cruza lo hace lentamente porque la prioridad de paso está dada por la luz verde.",
+            "B. No iniciar el cruce, hasta que el otro vehículo haya completado el suyo.",
+            "C. Avanzar rápidamente si el vehículo que cruza todavía no llegó a mitad del cruce, de esa manera se deja libre la intersección."
+        ],
+        "answer": "B. No iniciar el cruce, hasta que el otro vehículo haya completado el suyo.",
+        "image": "images\/no-cruzar.png"
+    },
+    {
+        "id": 57,
+        "question": "Cuando un semáforo cambia de luz roja a verde, está habilitando a reiniciar la marcha; no obstante ello, ¿qué precauciones se deben adoptar?",
+        "options": [
+            "A. No iniciar el cruce si no hay espacio para ubicar el vehículo del otro lado sin obstruir la circulación transversal.",
+            "B. Permitir, antes de avanzar, que complete el cruce otro vehículo o peatón que ya lo haya iniciado.",
+            "C. Ambas respuestas, la A y la B, son correctas."
+        ],
+        "answer": "C. Ambas respuestas, la A y la B, son correctas.",
+        "image": ""
+    },
+    {
+        "id": 58,
+        "question": "Una indicación puede estar expresada con una señal vertical o con una demarcación horizontal, ya que ambas tienen el mismo significado y orden jerárquico.",
+        "options": [
+            "A. Verdadero.",
+            "B. Falso."
+        ],
+        "answer": "A. Verdadero.",
+        "image": ""
+    },
+    {
+        "id": 59,
+        "question": "¿Qué indica esta demarcación amarilla en la calzada?",
+        "options": [
+            "A. Que es un sector destinado a la detención y al estacionamiento de vehículos.",
+            "B. Que se debe circular lentamente por su sector central.",
+            "C. Que no se debe circular sobre ella."
+        ],
+        "answer": "C. Que no se debe circular sobre ella.",
+        "image": "images\/demarcacion-amarilla.png"
+    },
+    {
+        "id": 60,
+        "question": "En materia de señalamiento horizontal, ¿qué se entiende por “isleta”?",
+        "options": [
+            "A. Son las rotondas.",
+            "B. Son los espacios reservados para estacionamiento exclusivo de motovehículos.",
+            "C. Son las marcas canalizadoras de tránsito. No se puede traspasar o circular sobre ellas."
+        ],
+        "answer": "C. Son las marcas canalizadoras de tránsito. No se puede traspasar o circular sobre ellas.",
+        "image": ""
+    },
+    {
+        "id": 61,
+        "question": "¿Qué significa esta demarcación amarilla en la calzada?",
+        "options": [
+            "A. Es una señalización que se utiliza únicamente para dividir los carriles de la vía.",
+            "B. Indica, para ambos sentidos de circulación, que no debe ser traspasada ni se puede circular sobre ella.",
+            "C. Significa que sólo pueden circular vehículos particulares."
+        ],
+        "answer": "B. Indica, para ambos sentidos de circulación, que no debe ser traspasada ni se puede circular sobre ella.",
+        "image": "images\/doble-linea-amarilla.png"
+    },
+    {
+        "id": 62,
+        "question": "En la siguiente imagen, ¿qué indican las líneas centrales de la calzada señaladas?",
+        "options": [
+            "A. Que se pueden traspasar.",
+            "B. Que está prohibido traspasarlas.",
+            "C. Que es una zona de máximo peligro."
+        ],
+        "answer": "A. Que se pueden traspasar.",
+        "image": "images\/linea-discontinua-blanca.png"
+    },
+    {
+        "id": 63,
+        "question": "Según la Ley Nº 2148, ¿qué indica la siguiente demarcación horizontal?",
+        "options": [
+            "A. Que está prohibido estacionar, pudiendo efectuarse la detención para ascenso y descenso de pasajeros.",
+            "B. Que es un espacio reservado al estacionamiento exclusivo de vehículos destinados al servicio de emergencia.",
+            "C. Que está prohibido estacionar o detenerse paralelo al cordón."
+        ],
+        "answer": "C. Que está prohibido estacionar o detenerse paralelo al cordón.",
+        "image": "images\/cera-roja.png"
+    },
+    {
+        "id": 64,
+        "question": "Según la Ley N° 2148, ¿qué indica un cordón pintado de este color?",
+        "options": [
+            "A. Área reservada de estacionamiento exclusivo de ciclorodados (bicicletas) y motovehículos.",
+            "B. Lugar reservado para ascenso y descenso de pasajeros.",
+            "C. Zona exclusiva para carga y descarga de mercaderías."
+        ],
+        "answer": "A. Área reservada de estacionamiento exclusivo de ciclorodados (bicicletas) y motovehículos.",
+        "image": "images\/cera-naranja.png"
+    },
+    {
+        "id": 65,
+        "question": "Según la Ley Nº 2148, ¿qué indica la siguiente demarcación horizontal?",
+        "options": [
+            "A. Que sólo está prohibido estacionar, pudiendo efectuarse detenciones.",
+            "B. Que es un lugar reservado para el estacionamiento exclusivo de vehículos destinados al transporte de pasajeros.",
+            "C. Que está prohibido estacionar o detenerse al costado de la vereda."
+        ],
+        "answer": "A. Que sólo está prohibido estacionar, pudiendo efectuarse detenciones.",
+        "image": "images\/cera-amarilla.png"
+    },
+    {
+        "id": 66,
+        "question": "¿Cuál es la importancia del color de las señales viales?",
+        "options": [
+            "A. El color es para llamar la atención al conductor de categoría particular.",
+            "B. El color es irrelevante para el conductor particular pero sí para el conductor profesional.",
+            "C. El color, además de su forma, brinda información al conductor sobre el trayecto de la vía por la cual circula."
+        ],
+        "answer": "C. El color, además de su forma, brinda información al conductor sobre el trayecto de la vía por la cual circula.",
+        "image": ""
+    },
+    {
+        "id": 67,
+        "question": "¿Cuáles son las señales preventivas?",
+        "options": [
+            "A. Aquellas que advierten la proximidad de una circunstancia o variación de la normalidad de la vía que puede resultar sorpresiva o peligrosa a la circulación.",
+            "B. Aquellas que no transmiten órdenes ni previenen sobre irregularidades o riesgos en la vía. Identifican, orientan y hacen referencia a servicios, lugares, etc.",
+            "C. Aquellas que transmiten órdenes específicas, de cumplimiento obligatorio en el lugar para el cual están destinadas."
+        ],
+        "answer": "A. Aquellas que advierten la proximidad de una circunstancia o variación de la normalidad de la vía que puede resultar sorpresiva o peligrosa a la circulación.",
+        "image": ""
+    },
+    {
+        "id": 68,
+        "question": "¿Qué indican las señales reglamentarias?",
+        "options": [
+            "A. Advierten la proximidad de una circunstancia o variación de la normalidad de la vía que puede resultar sorpresiva o peligrosa a la circulación.",
+            "B. Identifican, orientan y hacen referencia a servicios, lugares, etc.",
+            "C. Transmiten órdenes específicas, de cumplimiento obligatorio en el lugar para el cual están destinadas."
+        ],
+        "answer": "C. Transmiten órdenes específicas, de cumplimiento obligatorio en el lugar para el cual están destinadas.",
+        "image": ""
+    },
+    {
+        "id": 69,
+        "question": "¿Cuál de estas señales comunica “Prevención”?",
+        "options": [
+            "A. La señal A.",
+            "B. La señal B.",
+            "C. La señal C."
+        ],
+        "answer": "B. La señal B.",
+        "image": "images\/senal-prevencion.png"
+    },
+    {
+        "id": 70,
+        "question": "¿De qué color es la cartelería de Permitido Estacionar?",
+        "options": [
+            "A. Azul.",
+            "B. Blanco.",
+            "C. Rojo."
+        ],
+        "answer": "A. Azul",
+        "image": ""
+    },
+    {
+        "id": 71,
+        "question": "¿Cuál de estas señales es Reglamentaria?",
+        "options": [
+            "A. La señal A.",
+            "B. La señal B.",
+            "C. La señal C."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 72,
+        "question": "¿Cuál de estas señales es una señal reglamentaria?",
+        "options": [
+            "A. La señal A.",
+            "B. La señal B.",
+            "C. La señal C."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 73,
+        "question": "¿Cuál de estas señales es Informativa?",
+        "options": [
+            "A. La señal A.",
+            "B. La señal B.",
+            "C. La señal C."
+        ],
+        "answer": "A. La señal A.",
+        "image": "images\/senal-informativa.png"
+    },
+    {
+        "id": 74,
+        "question": "Indique qué tipo de señal es la que a continuación se muestra:",
+        "options": [
+            "A. Preventiva.",
+            "B. Reglamentaria.",
+            "C. Informativa."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 75,
+        "question": "¿Cuál de las siguientes imágenes , por forma y color, corresponde a la señal indicativa de una rotonda o pendiente pronunciada?",
+        "options": [
+            "A. Figura A.",
+            "B. Figura B.",
+            "C. Figura C."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 76,
+        "question": "¿Cuál de las siguientes imágenes, por forma y color, corresponde a la señal indicativa de estar próximo a una zona afectada por obras?",
+        "options": [
+            "A. Figura A.",
+            "B. Figura B.",
+            "C. Figura C."
+        ],
+        "answer": "B. Figura B.",
+        "image": "images\/senales\/obra.png"
+    },
+    {
+        "id": 77,
+        "question": "Frente a la siguiente situación de emergencia, ¿qué deben hacer los conductores que circulen en su proximidad?",
+        "options": [
+            "A. Aumentar la velocidad para no ser un obstáculo a este vehículo.",
+            "B. Avisar a otros conductores de la presencia de este vehículo, usando repetidamente la bocina.",
+            "C. Dar lugar a este vehículo, despejar el carril de emergencias y si fuera necesario detenerse."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 78,
+        "question": "El siguiente símbolo indica que se trata de un carril que debe ser liberado cuando se aproxima un vehículo en emergencia.",
+        "options": [
+            "A. Verdadero.",
+            "B. Falso."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 79,
+        "question": "Frente a la siguiente situación de emergencia, ¿hacia qué sector es recomendable que se aparten los vehículos de la imagen para facilitar el paso a la ambulancia?",
+        "options": [
+            "A. Ambos hacia su derecha.",
+            "B. El único que debería apartarse es el auto 2 hacia su derecha.",
+            "C. El auto 1 hacia su izquierda y el 2 hacia su derecha."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 80,
+        "question": "Frente a la siguiente situación de emergencia, ¿hacia qué sector es recomendable que se aparten los vehículos de la imagen para facilitar el paso a la ambulancia?",
+        "options": [
+            "A. Todos hacia su derecha.",
+            "B. El único que debería apartarse es el auto 2 hacia su derecha.",
+            "C. El auto 1 hacia su izquierda, mientras que el 2 y 3 hacia su derecha."
+        ],
+        "answer": "C. El auto 1 hacia su izquierda, mientras que el 2 y 3 hacia su derecha.",
+        "image": "images\/senales\/ambulancia-2.png"
+    },
+    {
+        "id": 81,
+        "question": "Frente a la siguiente situación de emergencia, ¿qué deben hacer los conductores que circulen en su proximidad?",
+        "options": [
+            "A. Aumentar la velocidad para no ser un obstáculo a este vehículo.",
+            "B. Avisar a otros conductores de la presencia de este vehículo, usando repetidamente la bocina.",
+            "C. Dar lugar a este vehículo, despejar el carril de emergencias y si fuera necesario detenerse."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 82,
+        "question": "Ud. se encuentra frente a la siguiente situación donde el conductor toca repetidamente la bocina, ¿qué debe hacer si se encuentra conduciendo en su proximidad?",
+        "options": [
+            "A. Cederle el paso, ya que está indicando que se encuentra en emergencia.",
+            "B. Brindar mi colaboración, ya que está indicando que el vehículo tiene un desperfecto mecánico.",
+            "C. Alertar a otros conductores, tocando repetidamente la bocina, que ese vehículo cruzará un semáforo en rojo."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 83,
+        "question": "En esta intersección sin semáforos, donde el conductor del vehículo realiza un giro a la derecha, ¿quién tiene prioridad de paso?",
+        "options": [
+            "A. El automóvil, porque circula por la mano derecha.",
+            "B. El ciclista, porque el automóvil pierde la prioridad al querer girar.",
+            "C. El ciclista, porque al circular por la ciclovía siempre tiene prioridad."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 84,
+        "question": "En un cruce de dos calles sin semáforo, frente a la siguiente situación, ¿quién tiene prioridad de paso?",
+        "options": [
+            "A. El vehículo A, ya que está circulando por la derecha.",
+            "B. Los vehículos B, ya que son varios los que circulan por esa calle.",
+            "C. El vehículo A, ya que está saliendo del paso a nivel ferroviario."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 85,
+        "question": "En un cruce de dos calles sin semáforo, frente a la siguiente situación, ¿quién tiene prioridad de paso?",
+        "options": [
+            "A. El vehículo A.",
+            "B. El vehículo B."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 86,
+        "question": "¿Quién tiene prioridad de paso en el cruce de estas dos calles?",
+        "options": [
+            "A. Los vehículos que circulan por la calle A.",
+            "B. Los vehículos que circulan por la calle B."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 87,
+        "question": "¿Quién tiene prioridad de paso en el cruce de estas dos calles?",
+        "options": [
+            "A. El vehículo A.",
+            "B. El vehículo B."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 88,
+        "question": "¿Qué vehículo tiene prioridad de paso en esta intersección sin semáforo?",
+        "options": [
+            "A. El vehículo A porque circula por una avenida.",
+            "B. El vehículo B porque circula por la derecha.",
+            "C. Es indistinto ya que es una esquina sin semáforo."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 89,
+        "question": "Al conducir un vehículo y llegar a esta intersección, ¿cómo debe proceder frente a esta señal?",
+        "options": [
+            "A. Disminuir un poco la velocidad y mirar que no se acerquen vehículos por la vía a la que se va a incorporar.",
+            "B. Reducir la velocidad y detener el vehículo antes de la senda peatonal.",
+            "C. Avanzar."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 90,
+        "question": "Como conductor de un vehículo, ¿cómo debe proceder frente a esta señal horizontal?",
+        "options": [
+            "A. Disminuir un poco la velocidad y mirar que no se acerquen vehículos por la vía a la que se va a incorporar.",
+            "B. Reducir la velocidad y detener el vehículo antes de la senda peatonal.",
+            "C. Avanzar."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 91,
+        "question": "Estas señales son las únicas que indican que se pierde la prioridad de paso en una bocacalle sin semáforo",
+        "options": [
+            "A. Verdadero.",
+            "B. Falso."
+        ],
+        "answer": "A. Verdadero.",
+        "image": "images\/senales\/senal-perdida-prioridad.png"
+    },
+    {
+        "id": 92,
+        "question": "De acuerdo a la Ley N° 2148, en encrucijadas sin semáforos, ¿cuál es el orden de prioridad de paso según el tipo de arteria?",
+        "options": [
+            "A. 1° Pasaje - 2° Calle - 3° Avenida.",
+            "B. 1° Avenida - 2° Calle - 3° Pasaje.",
+            "C. Es indistinto, ya que el vehículo que circula por la derecha siempre tiene prioridad."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 93,
+        "question": "Como norma de carácter general, ¿quién tiene prioridad de paso en una encrucijada sin semáforos?",
+        "options": [
+            "A. Los vehículos de transporte de pasajero.",
+            "B. El vehículo de menor tamaño.",
+            "C. El vehículo que se presenta por el lado derecho."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 94,
+        "question": "En la siguiente situación, ¿a quién le corresponde la prioridad de paso?",
+        "options": [
+            "A. Al automóvil.",
+            "B. Al colectivo.",
+            "C. Es indistinto."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 95,
+        "question": "Frente a esta situación de obstrucción de vía, ¿qué debe hacer el conductor del vehículo señalado?",
+        "options": [
+            "A. Debe ceder el paso al vehículo que circula en el sentido contrario.",
+            "B. Tiene prioridad de paso sobre el otro vehículo.",
+            "C. La normativa no establece prioridad de paso ante esta situación."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 96,
+        "question": "En la siguiente situación, ¿a quién le corresponde la prioridad de paso?",
+        "options": [
+            "A. Al vehículo A, ya que circula por la derecha.",
+            "B. Al vehículo B, ya que circula por una avenida.",
+            "C. Es indistinto."
+        ],
+        "answer": "B. Al vehículo B, ya que circula por una avenida.",
+        "image": "images\/prioridad-avenida.png"
+    },
+    {
+        "id": 97,
+        "question": "¿Quién tiene prioridad de paso en una rotonda?",
+        "options": [
+            "El vehículo que circule por la derecha.",
+            "El vehículo que pretende acceder a la rotonda.",
+            "El vehículo que se encuentra dentro de la calzada circular."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 98,
+        "question": "En esta situación, donde hay una calzada circular, ¿quién tiene la prioridad de paso?",
+        "options": [
+            "El vehículo A.",
+            "El vehículo B.",
+            "Es indistinto."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 99,
+        "question": "Como norma general, en una arteria de doble circulación, con pendiente pronunciada y con un ancho que no permite la circulación simultánea de dos vehículos, ¿quién tiene la prioridad de paso?",
+        "options": [
+            "El vehículo que desciende.",
+            "El vehículo que asciende.",
+            "No hay prioridad, cualquiera de ellos."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 100,
+        "question": "En esta pendiente estrecha, ¿cuál de los dos vehículos tiene prioridad de paso?",
+        "options": [
+            "A. El vehículo A.",
+            "B. El vehículo B."
+        ],
+        "answer": "B. El vehículo B.",
+        "image": "images\/prioridad-pendiente.png"
+    },
+    {
+        "id": 101,
+        "question": "¿Cuándo se debe ceder el paso a los vehículos que desean incorporarse al tránsito desde el lugar donde estaban estacionados o desde un garaje?",
+        "options": [
+            "Siempre, independientemente de cómo se encuentre el tránsito vehicular.",
+            "Cuando el tránsito se encuentra interrumpido por cualquier razón.",
+            "Nunca, independientemente de cómo se encuentre el tránsito vehicular."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 102,
+        "question": "El vehículo señalizado quiere incorporarse al tránsito, ¿tiene prioridad de paso sobre los otros vehículos que están circulando por esta arteria?",
+        "options": [
+            "A. No, porque los vehículos de la arteria, a la que se pretende ingresar, están circulando.",
+            "B. Sí, porque se encuentra a la derecha.",
+            "C. Sí, porque señalizó su maniobra."
+        ],
+        "answer": "A. No, porque los vehículos de la arteria, a la que se pretende ingresar, están circulando.",
+        "image": "images\/incorporacion-transito.png"
+    },
+    {
+        "id": 103,
+        "question": "El vehículo señalizado quiere incorporarse al tránsito, ¿tiene prioridad de paso sobre los otros vehículos que están detenidos en la arteria?",
+        "options": [
+            "No. La prioridad es de los otros vehículos, independientemente si están detenidos o circulando.",
+            "Sí, porque se encuentra el tránsito detenido y deben cederle el paso.",
+            "No. La Ley no menciona nada al respecto, sólo se expresa sobre las prioridades en intersecciones no semaforizadas."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 104,
+        "question": "En la siguiente situación, ¿el vehículo B puede sobrepasar al vehículo A?",
+        "options": [
+            "Sí, salvo que se acerque un vehículo en el sentido contrario.",
+            "No, ya que está prohibido por la demarcación horizontal.",
+            "Sí, haciendo las señales de luces correspondientes y si el vehículo que circula en sentido contrario está lejos."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 105,
+        "question": "¿Cuáles de los siguientes vehículos NO se encuentran en infracción?",
+        "options": [
+            "Los vehículos A y B.",
+            "Los vehículos A y C.",
+            "Los vehículos B y C."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 106,
+        "question": "El vehículo A pretende cambiar de carril hacia su derecha, ¿cuál de los dos vehículos tiene prioridad?",
+        "options": [
+            "A. El vehículo A.",
+            "B. El vehículo B."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 107,
+        "question": "En este tipo de arteria, ¿quién tiene prioridad cuando se desea realizar un cambio de carril?",
+        "options": [
+            "A. El vehículo que circula por el carril que se pretende ocupar.",
+            "B. El vehículo que realiza el cambio de carril.",
+            "C. El vehículo del carril más lento."
+        ],
+        "answer": "A. El vehículo que circula por el carril que se pretende ocupar.",
+        "image": "images\/prioridad-carril.png"
+    },
+    {
+        "id": 108,
+        "question": "Es obligatorio al finalizar un adelantamiento...",
+        "options": [
+            "A. Permanecer en el carril ocupado, independientemente de la fluidez del tránsito.",
+            "B. Incorporarse al carril derecho, si éste se encuentra libre, de forma gradual y sin obstaculizar la fluidez de tránsito.",
+            "C. Incorporarse al carril derecho, aunque ésto implique que otro vehículo deba modificar su velocidad."
+        ],
+        "answer": "B. Incorporarse al carril derecho, si éste se encuentra libre, de forma gradual y sin obstaculizar la fluidez de tránsito.",
+        "image": ""
+    },
+    {
+        "id": 109,
+        "question": "¿Cuál de estos carriles es el llamado \"\"carril de sobrepaso\"\"?",
+        "options": [
+            "A. Cualquiera de ellos.",
+            "B. Sólo el carril señalado como A.",
+            "C. Sólo el carril señalado como F."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 110,
+        "question": "El vehículo, que circula por el carril destinado al tránsito lento, no puede abandonarlo para sobrepasar a otro vehículo que transita más lento.",
+        "options": [
+            "A. Verdadero.",
+            "B. Falso."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 111,
+        "question": "El conductor del vehículo A quiere volver rápidamente al carril derecho porque ve ante él una situación de peligro, ¿qué debe hacer el conductor del vehículo B?",
+        "options": [
+            "A. Aumentar la velocidad para que realice la maniobra detrás suyo.",
+            "B. Reducir la velocidad para facilitarle el retorno al carril.",
+            "C. Tocar bocina y hacer guiño de luces para indicarle que no debe realizar la maniobra."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 112,
+        "question": "En este tramo de la vía no se puede realizar un sobrepaso",
+        "options": [
+            "Verdadero.",
+            "Falso."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 113,
+        "question": "Al advertir que está por ser sobrepasado, ¿cuál debería ser su actitud?",
+        "options": [
+            "Circular por la banquina.",
+            "Circular por la derecha de la calzada y mantenerse. En el caso de ser necesario, reducir la velocidad.",
+            "Ambas respuestas, A y B, son correctas."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 114,
+        "question": "¿Está permitido sobrepasar a otro vehículo en este lugar?",
+        "options": [
+            "Sí, salvo que haya una señal que indique lo contrario.",
+            "No, está prohibido por normativa.",
+            "Sólo en el caso de que no perjudique la circulación de otros vehículos."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 115,
+        "question": "Cuando varios vehículos circulan encolumnados, ¿cuál de ellos tiene prioridad para realizar el sobrepaso?",
+        "options": [
+            "El que lo intente primero.",
+            "El último de la fila.",
+            "El que circula más próximo al vehículo que se desea sobrepasar."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 116,
+        "question": "Según la Ley N°2148, ¿qué significa el término sobrepaso?",
+        "options": [
+            "Sobrepasar la línea de otro vehículo en circulación, sin necesidad de cambiar de carril.",
+            "Sobrepasar la línea de otro vehículo en circulación, cambiando de carril.",
+            "Exceder el límite de velocidad máxima."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 117,
+        "question": "¿Qué peligro debe preverse al sobrepasar un colectivo detenido?",
+        "options": [
+            "Que los peatones, ocultos por el colectivo, puedan cruzar por delante o por detrás de éste.",
+            "Que los pasajeros bajen por la parte izquierda del colectivo detenido.",
+            "Ninguno, mientras no sobrepase la velocidad máxima permitida por la Ley."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 118,
+        "question": "En esta situación, ¿quién tiene prioridad para realizar el sobrepaso al camión?",
+        "options": [
+            "El vehículo A.",
+            "El vehículo B.",
+            "El vehículo C."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 119,
+        "question": "Si al llegar a una intersección sin semáforos, se encuentra que el vehículo que está delante suyo está detenido esperando poder doblar hacia la izquierda, ¿qué debe hacer si ud. desea continuar en línea recta?",
+        "options": [
+            "Sobrepasarlo por la derecha de manera segura, colocando luz de giro y observando por los espejos retrovisores.",
+            "Sobrepaso por la izquierda, colocando la luz de giro y observando por los espejos retrovisores.",
+            "Tocarle bocina para indicarle que debe seguir."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 120,
+        "question": "¿Se puede traspasar la siguiente señal horizontal?",
+        "options": [
+            "Sí, porque ordena la circulación de carriles e indica que se puede sobrepasar a otro vehículo.",
+            "Sólo cuando la vía tiene dos carriles por sentido de circulación.",
+            "No, porque indica prohibición de sobrepaso."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 121,
+        "question": "Como norma general, ¿dónde está prohibido el sobrepaso de un vehículo?",
+        "options": [
+            "Donde la delimitación de carriles es de trazo continuo.",
+            "En curvas, encrucijadas, pasos a nivel o puentes.",
+            "Ambas respuestas, A y B, son correctas."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 122,
+        "question": "En un túnel, con ambos sentidos de circulación, ¿está permitido sobrepasar a un vehículo?",
+        "options": [
+            "Sí, cuando no haya señal que lo prohíba.",
+            "No, ya que está prohibido por normativa.",
+            "Sí, si hay suficiente visibilidad."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 123,
+        "question": "En una vía de doble sentido de circulación, ¿qué deberá comprobar antes de iniciar un sobrepaso?",
+        "options": [
+            "Que el vehículo que antecede, no tenga las luces intermitentes encendidas y que ningún vehículo circule en sentido contrario, mientras dure la maniobra de sobrepaso.",
+            "Que ningún otro vehículo esté realizando la maniobra de sobrepaso.",
+            "Ambas respuestas, A y B, son correctas."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 124,
+        "question": "En este lugar, ¿está permitido sobrepasar a otro vehículo?",
+        "options": [
+            "Sí, salvo que haya una señal que indique lo contrario.",
+            "No, está prohibido por normativa.",
+            "Sólo si no se perjudica la circulación de otros vehículos."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 125,
+        "question": "Frente a la demarcación central de la calzada señalada, ¿cuál es la conducta a seguir?",
+        "options": [
+            "A. Se debe respetar lo que rige con respecto a la línea más próxima; si es continua no traspasarla y si es discontinua está permitido hacerlo.",
+            "B. Se debe respetar lo que rige con respecto a la línea más próxima; si es discontinua no traspasarla y si es continua está permitido hacerlo.",
+            "C. No debe traspasarse ninguna de ellas."
+        ],
+        "answer": "A. Se debe respetar lo que rige con respecto a la línea más próxima; si es continua no traspasarla y si es discontinua está permitido hacerlo.",
+        "image": "images\/demarcacion-central.png"
+    },
+    {
+        "id": 126,
+        "question": "¿Qué indica esta demarcación amarilla en la calzada?",
+        "options": [
+            "Indica que se puede traspasar.",
+            "Divide sentidos opuestos de circulación e indica que está prohibido traspasarla.",
+            "Que es una zona que se puede circular sobre ella."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 127,
+        "question": "El carril de sobrepaso en una autopista sirve para...",
+        "options": [
+            "Circular por él cuando a la derecha existe otro carril disponible.",
+            "Circular por él siempre que se conduzca a la mayor velocidad permitida.",
+            "Realizar maniobras de sobrepaso."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 128,
+        "question": "¿A qué se denomina \"carril de aceleración\"?",
+        "options": [
+            "Es el carril de incorporación a una autopista.",
+            "Es el carril derecho de una autopista.",
+            "Es el carril izquierdo de una autopista."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 129,
+        "question": "El vehículo señalado con un círculo rojo, ¿circula correctamente?",
+        "options": [
+            "Sí, porque en esta vía las luces deben estar encendidas.",
+            "Sí, ya que mantiene una distancia prudencial respecto del resto de los vehículos.",
+            "No, dado que está circulando por la banquina."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 130,
+        "question": "Un vehículo podrá circular por la franja paralela a la calzada, indicada en la imagen, sólo cuando el flujo vehicular esté absolutamente congestionado.",
+        "options": [
+            "Verdadero.",
+            "Falso."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 131,
+        "question": "El vehículo señalizado tiene permitido girar a la izquierda en este cruce que no tiene semáforo.",
+        "options": [
+            "Verdadero.",
+            "Falso."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 132,
+        "question": "Ud. viene circulando por una avenida de doble mano y al llegar a la bocacalle, precisa girar a la izquierda para tomar una calle de único sentido. De acuerdo a la Ley Nº 2148, ¿en qué condiciones puede efectuar esa maniobra?",
+        "options": [
+            "A. Si hay un semáforo de giro que me habilite (en verde).",
+            "B. Si es un cruce sin semáforos y no se acerca ningún vehículo por la mano de circulación contraria a la de mi avance.",
+            "C. Ambas respuestas, A y B, son correctas."
+        ],
+        "answer": "C. Ambas respuestas, A y B, son correctas.",
+        "image": ""
+    },
+    {
+        "id": 133,
+        "question": "En un cruce sin semáforos, un vehículo que se encuentra circulando por una avenida doble mano, tiene permitido girar a su izquierda para tomar una calle de único sentido.",
+        "options": [
+            "A. Verdadero.",
+            "B. Falso."
+        ],
+        "answer": "A. Verdadero.",
+        "image": ""
+    },
+    {
+        "id": 134,
+        "question": "De acuerdo a la Ley N° 2148, ¿está permitido realizar el siguiente giro?",
+        "options": [
+            "A. No, ya que sólo está permitido hacer ese giro si existe un semáforo que lo habilita.",
+            "B. Sí, ya que es una intersección no semaforizada.",
+            "C. No, ya que es una vía de doble sentido de circulación."
+        ],
+        "answer": "B. Sí, ya que es una intersección no semaforizada.",
+        "image": "images\/interseccion_no_semaforizada.png"
+    },
+    {
+        "id": 135,
+        "question": "De acuerdo a la Ley N° 2148, ¿está permitido realizar este giro?",
+        "options": [
+            "A. No, porque al ser una intersección semaforizada pero sin giro, no está permitido realizar esa maniobra.",
+            "B. Sí, ya que el semáforo está en verde.",
+            "C. No, ya que es una vía de doble sentido de circulación."
+        ],
+        "answer": "A. No, porque al ser una intersección semaforizada pero sin giro, no está permitido realizar esa maniobra.",
+        "image": "images\/interseccion_semaforizada.png"
+    },
+    {
+        "id": 136,
+        "question": "El vehículo con un círculo de color rojo quería girar a la derecha y, por error continuó en línea recta, de modo que:",
+        "options": [
+            "A. Puede circular marcha atrás, porque es un tramo corto el que tiene que recorrer, y efectuar el giro.",
+            "B. Puede dar la vuelta en U para tomar el sentido contrario y así efectuar el giro programado.",
+            "C. Ambas respuestas, A y B, son incorrectas."
+        ],
+        "answer": "C. Ambas respuestas, A y B, son incorrectas.",
+        "image": "images\/giro_incorrecto.png"
+    },
+    {
+        "id": 137,
+        "question": "Según las normas generales, ¿cuál es la velocidad máxima permitida en esta calle?",
+        "options": [
+            "A. 60 km\/h.",
+            "B. 40 km\/h.",
+            "C. 70 km\/h."
+        ],
+        "answer": "B. 40 km\/h.",
+        "image": "images\/velocidad_minima_maxima_calle.png"
+    },
+    {
+        "id": 138,
+        "question": "Según las normas generales, ¿cuál es la velocidad mínima permitida en esta calle?",
+        "options": [
+            "A. 30 km\/h.",
+            "B. 40 km\/h.",
+            "C. 20 km\/h."
+        ],
+        "answer": "C. 20 km\/h.",
+        "image": "images\/velocidad_minima_maxima_calle.png"
+    },
+    {
+        "id": 139,
+        "question": "Según las normas generales, ¿cuál es la velocidad máxima permitida para un automóvil particular en esta avenida?",
+        "options": [
+            "A. 40 km\/h.",
+            "B. 70 km\/h.",
+            "C. 60 km\/h."
+        ],
+        "answer": "C. 60 km\/h.",
+        "image": "images\/velocidad_maxima_avenida.png"
+    },
+    {
+        "id": 140,
+        "question": "¿Cuál es la velocidad máxima permitida para un automóvil particular en este tramo de la avenida?",
+        "options": [
+            "A. 60 km\/h.",
+            "B. 50 km\/h.",
+            "C. 40 km\/h."
+        ],
+        "answer": "C. 40 km\/h.",
+        "image": "images\/velocidad_maxima_avenida_40.png"
+    },
+    {
+        "id": 141,
+        "question": "¿Cuál es la velocidad máxima permitida para automóviles particulares en la Avenida Costanera Rafael Obligado que se visualiza en la imagen?",
+        "options": [
+            "A. 60 km\/h.",
+            "B. 70 km\/h.",
+            "C. 50 km\/h."
+        ],
+        "answer": "B. 70 km\/h.",
+        "image": "images\/velocidad_maxima_costanera.png"
+    },
+    {
+        "id": 142,
+        "question": "¿Cuál es la velocidad máxima permitida para automóviles particulares en este tramo de la Av. Costanera Rafael Obligado?",
+        "options": [
+            "A. 60 km\/h.",
+            "B. 70 km\/h.",
+            "C. 40 km\/h."
+        ],
+        "answer": "A. 60 km\/h.",
+        "image": "images\/velocidad_maxima_costanera_60.png"
+    },
+    {
+        "id": 143,
+        "question": "Según la Ley 2148, los límites de velocidad para un automóvil particular que circula por esta arteria son de 30 km\/h (mínima) y 60 km\/h (máxima).",
+        "options": [
+            "A. Verdadero.",
+            "B. Falso."
+        ],
+        "answer": "A. Verdadero.",
+        "image": "images\/velocidad_minima_maxima_arteria.png"
+    },
+    {
+        "id": 144,
+        "question": "Según las normas generales, ¿cuál es la velocidad máxima permitida para automóviles particulares en esta zona de la ruta?",
+        "options": [
+            "A. 110 km\/h.",
+            "B. 130 km\/h.",
+            "C. 80 km\/h."
+        ],
+        "answer": "A. 110 km\/h.",
+        "image": "images\/velocidad_maxima_ruta.png"
+    },
+    {
+        "id": 145,
+        "question": "Según las normas generales, ¿cuál es la velocidad máxima que puede alcanzar un vehículo, al circular por ruta cuando atraviesa una zona urbana?",
+        "options": [
+            "A. 60 km\/h.",
+            "B. 80 km\/h.",
+            "C. 90 km\/h."
+        ],
+        "answer": "A. 60 km\/h",
+        "image": ""
+    },
+    {
+        "id": 146,
+        "question": "Al circular por una ruta a la velocidad máxima permitida sólo se está habilitado a superarla en el momento del sobrepaso.",
+        "options": [
+            "A. Verdadero.",
+            "B. Falso."
+        ],
+        "answer": "B. Falso.",
+        "image": ""
+    },
+    {
+        "id": 147,
+        "question": "¿Cuál es la velocidad máxima permitida en este tramo de calle?",
+        "options": [
+            "A. 40 km\/h.",
+            "B. 20 km\/h.",
+            "C. 30 km\/h."
+        ],
+        "answer": "B. 20 km\/h.",
+        "image": "images\/velocidad_maxima_calle_20.png"
+    },
+    {
+        "id": 148,
+        "question": "¿Cuál es la velocidad máxima permitida en este tramo de calle?",
+        "options": [
+            "20 km\/h.",
+            "40 km\/h.",
+            "30 km\/h."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 149,
+        "question": "¿Cuál es la velocidad máxima permitida para automóviles particulares en este tramo de la Av. Gral Roca, por encontrarse cerca de un establecimiento escolar?",
+        "options": [
+            "30 km\/h.",
+            "40 km\/h.",
+            "60 km\/h."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 150,
+        "question": "¿El límite de velocidad máxima de 20 km\/h en este tramo de calle se debe respetar sólo en el horario de funcionamiento escolar?",
+        "options": [
+            "No, ya que el límite de la señal de tránsito rige independientemente del día y horario.",
+            "Sí, ya que la Ley 2148 establece que esta restricción es durante el horario de funcionamiento escolar."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 151,
+        "question": "Al pretender abandonar una autopista o semiautopista, ¿cuándo se debe reducir la velocidad?",
+        "options": [
+            "Poco antes de abandonar la misma.",
+            "Cuando se haya entrado en el carril de desaceleración.",
+            "Cuando se ingresa a la nueva vía de circulación."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 152,
+        "question": "Según Ley N° 2148, ¿cuál es la velocidad máxima permitida para automóviles particulares en los carriles centrales de la Av. Gral. Paz, en el tramo entre Autopista Ingeniero Pascual Palazzo y Av. 27 de Febrero?",
+        "options": [
+            "60 km\/h.",
+            "80 km\/h.",
+            "100 km\/h."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 153,
+        "question": "¿Cuál es la velocidad máxima permitida para un automóvil particular en Av. Intendente Cantilo, salvo señalización que indique otra velocidad?",
+        "options": [
+            "60 km\/h.",
+            "110 km\/h.",
+            "100 km\/h."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 154,
+        "question": "Según la Ley Nacional N° 24.449, ¿cuál es la velocidad máxima permitida para automóviles particulares en semiautopistas?",
+        "options": [
+            "130 km\/h.",
+            "120 km\/h.",
+            "110 km\/h."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 155,
+        "question": "Según la Ley Nacional N º 24.449, en carácter general, ¿cuál es la velocidad mínima permitida en las semiautopistas?",
+        "options": [
+            "40 km\/h.",
+            "50 km\/h.",
+            "60 km\/h."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 156,
+        "question": "¿Qué se conoce como velocidad precautoria?",
+        "options": [
+            "A la velocidad adecuada a las circunstancias (dentro de los límites establecidos) que permite mantener el total dominio del vehículo sin generar riesgo.",
+            "La circulación a la velocidad mínima establecida para una vía.",
+            "La circulación a no más de 30 km\/h en calles y de 45 km\/h en avenidas."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 157,
+        "question": "En este cruce de dos calles sin semáforos, ¿cuál es el límite superior de la velocidad precautoria establecida por ley?",
+        "options": [
+            "20 kilómetros por hora.",
+            "40 kilómetros por hora.",
+            "30 kilómetros por hora."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 158,
+        "question": "Según la Ley N° 2148, ¿cuál es la velocidad precautoria frente a establecimientos escolares durante los horarios de ingreso y egreso?",
+        "options": [
+            "Es de 20 km\/h para todas las arterias.",
+            "No más de 30 km\/h en calles y de 45 km\/h en avenidas.",
+            "Es igual a la mínima establecida para el tipo de arteria correspondiente."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 159,
+        "question": "Según la Ley N° 2148, ¿cuál es el límite superior de la velocidad precautoria en un paso nivel?",
+        "options": [
+            "20 kilómetros por hora.",
+            "40 kilómetros por hora.",
+            "30 kilómetros por hora."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 160,
+        "question": "Los vehículos que circulan por la siguiente avenida, al llegar a esta bocacalle sin semáforos, ¿cuál es el límite superior de velocidad precautoria que deben respetar?",
+        "options": [
+            "20 kilómetros por hora.",
+            "40 kilómetros por hora.",
+            "30 kilómetros por hora."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 161,
+        "question": "¿A qué se denomina “distancia de seguridad”?",
+        "options": [
+            "A la distancia mínima que se debe mantener con el vehículo que circula adelante para tener un mayor margen de reacción y en caso de frenada repentina no se colisione con él.",
+            "A la distancia que se debe mantener con el vehículo que circula en el carril paralelo, para realizar un sobrepaso seguro.",
+            "A la distancia que recorre el vehículo desde que el conductor percibe una situación de peligro hasta que acciona el freno."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 162,
+        "question": "¿Cuál es la “distancia mínima de seguridad” a la que debe circular el vehículo A con respecto al B?",
+        "options": [
+            "A una diferencia de dos segundos.",
+            "A una distancia de 2 metros.",
+            "No existe una determinada. Sólo está prohibido circular inmediatamente detrás, sin dejar distancia."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 163,
+        "question": "¿A qué se denomina “tiempo de reacción”?",
+        "options": [
+            "Al tiempo que pasa desde que se empieza una maniobra hasta que se termina.",
+            "Al tiempo que pasa desde que se enciende el vehículo hasta que se empieza a circular.",
+            "Al tiempo que pasa desde que se advierte una situación de riesgo hasta que se toma una decisión."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 164,
+        "question": "¿A qué se denomina \"distancia de reacción\"?",
+        "options": [
+            "A la distancia que recorre un vehículo hasta su detención.",
+            "A la distancia que debe guardar un vehículo, respecto de otro, para poder maniobrar.",
+            "A la distancia que recorre un vehículo desde que el conductor percibe un peligro hasta que toma una decisión."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 165,
+        "question": "Circular por debajo del límite mínimo de velocidad puede causar incidentes.",
+        "options": [
+            "Verdadero.",
+            "Falso."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 166,
+        "question": "¿Qué relación existe entre la velocidad y el campo visual del conductor?",
+        "options": [
+            "A mayor velocidad, menor campo visual.",
+            "A menor velocidad, menor campo visual.",
+            "A mayor velocidad, mayor campo visual."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 167,
+        "question": "Los excesos de velocidad...",
+        "options": [
+            "En la actualidad apenas tienen incidencia en los incidentes, debido a la seguridad de los vehículos.",
+            "Son responsables de la mayoría de los incidentes solamente en vías de doble sentido.",
+            "Son responsables de la mayoría de los incidentes fatales cualquiera sea la vía de circulación."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 168,
+        "question": "Circular a velocidad constante y dentro de los límites establecidos por la Ley, además de minimizar las posibilidades de provocar un siniestro vial, puede optimizar el consumo de combustible en un vehículo.",
+        "options": [
+            "Verdadero.",
+            "Falso."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 169,
+        "question": "Circular a mayor velocidad de la precautoria implica que aumenten las posibilidades de que un siniestro vial sea más grave.",
+        "options": [
+            "A. Verdadero.",
+            "B. Falso."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 170,
+        "question": "¿Cuál es la manera más adecuada de conducir un vehículo en este tramo de la ruta?",
+        "options": [
+            "A. Aumentar la velocidad gradualmente antes de ingresar en la curva.",
+            "B. Desacelerar antes de ingresar a la curva.",
+            "C. Mantener la misma velocidad antes de la curva y acelerar mientras se circula en ella."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 171,
+        "question": "Si al circular por ruta, el vehículo sale involuntariamente de la calzada, es recomendable:",
+        "options": [
+            "A. Usar el freno de mano.",
+            "B. Desacelerar (no frenar).",
+            "C. Accionar fuertemente el pedal de freno."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 172,
+        "question": "Si ve esta señal mientras conduce, usted debe…",
+        "options": [
+            "A. Reducir la velocidad del vehículo",
+            "B. Incrementar la velocidad del vehículo",
+            "C. Dar vuelta a la izquierda y después a la derecha"
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 173,
+        "question": "Si al circular en ruta se encuentra con esta señal, ¿qué conducta debe seguir?",
+        "options": [
+            "A. Se debe disminuir la velocidad y prestar atención a la posible aproximación de trenes.",
+            "B. Se continúa con la misma velocidad, salvo que se haga efectiva la aproximación del tren.",
+            "C. Se indica al resto de los conductores, la precaución sobre la aproximación de trenes, colocando balizas."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 174,
+        "question": "¿El vehículo de la imagen se encuentra en infracción?",
+        "options": [
+            "A. Sí, salvo que el propietario del vehículo sea el mismo que el de la vivienda.",
+            "B. No, ya que hay espacio suficiente para el paso del peatón.",
+            "C. Ambas respuestas, A y B, son incorrectas."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 175,
+        "question": "¿Es correcto estacionar el vehículo de esta manera?",
+        "options": [
+            "A. No, excepto que se encuentre junto al cordón del garaje del propietario del vehículo.",
+            "B. Sí, siempre que se estacione paralelo al cordón los días no hábiles.",
+            "C. No. Está prohibido ya que pone en riesgo a los ciclistas."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 176,
+        "question": "El vehículo con la oblea universal de discapacidad que se muestra en esta imagen, ¿se encuentra en infracción?",
+        "options": [
+            "A. No, ya que al portar la oblea universal de discapacidad tiene libre estacionamiento y por ello puede estacionar en este lugar.",
+            "B. Sí. Todo vehículo tiene prohibido estacionar en este sector ya que pone en riesgo a pasajeros y peatones."
+        ],
+        "answer": "B. Sí. Todo vehículo tiene prohibido estacionar en este sector ya que pone en riesgo a pasajeros y peatones.",
+        "image": "images\/vehiculo-infraccion-discapacidad.png"
+    },
+    {
+        "id": 177,
+        "question": "Un vehículo con emblema internacional para personas con discapacidad puede ser remitido en algunos casos.",
+        "options": [
+            "A. Verdadero.",
+            "B. Falso."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 178,
+        "question": "¿Es correcta la detención del vehículo en este sector?",
+        "options": [
+            "A. Sí, ya que se encuentra con balizas encendidas.",
+            "B. Sí, porque sólo está prohibido el estacionamiento.",
+            "C. No, ya que tanto la detención como el estacionamiento en este sector se encuentra prohibido."
+        ],
+        "answer": "C. No, ya que tanto la detención como el estacionamiento en este sector se encuentra prohibido.",
+        "image": "images\/detencion_prohibida.png"
+    },
+    {
+        "id": 179,
+        "question": "¿Qué línea debe tomarse de referencia cuando se detiene o estaciona en proximidad de una esquina?",
+        "options": [
+            "A. La línea peatonal.",
+            "B. La línea imaginaria de prolongación de ochava.",
+            "C. La línea de edificación transversal."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 180,
+        "question": "Como norma general, ¿qué distancia debe dejarse libre cuando se va a estacionar frente a este tipo de instituciones?",
+        "options": [
+            "A. Todo el frente del edificio.",
+            "B. 10 metros de cada lado de la entrada.",
+            "C. 5 metros de cada lado de la entrada."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 181,
+        "question": "Para poder estacionar en esta zona, se deben dejar libre al menos de 5 metros para cada lado de la entrada.",
+        "options": [
+            "A. Verdadero.",
+            "B. Falso."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 182,
+        "question": "Como norma general, frente a esta señal, ¿está permitido detenerse para el ascenso o descenso de",
+        "options": [
+            "A. No. Está prohibido estacionar y detenerse.",
+            "B. Sí. Sólo está prohibido estacionar pero no detenerse.",
+            "C. Según la hora en que quiera realizarse la detención."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 183,
+        "question": "En estas zonas, está permitido estacionar a partir de los 20 metros para cada lado.",
+        "options": [
+            "A. Verdadero.",
+            "B. Falso."
+        ],
+        "answer": "B. Falso.",
+        "image": "images\/zonas_prohibidas_estacionamiento.png"
+    },
+    {
+        "id": 184,
+        "question": "La Ley Nº 2148 establece como norma general que en avenidas de este tipo, está prohibido estacionar vehículos...",
+        "options": [
+            "A. Junto a ambas aceras los días hábiles entre las 7 y las 21 horas.",
+            "B. Junto a la acera derecha los días hábiles entre las 7 y las 21 horas.",
+            "C. Junto a la acera izquierda los días hábiles entre las 7 y las 21 horas."
+        ],
+        "answer": "A. Junto a ambas aceras los días hábiles entre las 7 y las 21 horas.",
+        "image": "images\/avenida_prohibido_estacionar.png"
+    },
+    {
+        "id": 185,
+        "question": "La Ley Nº 2148 establece como norma general que en avenidas de este tipo, está prohibido estacionar vehículos…",
+        "options": [
+            "A. Junto a la acera izquierda los días hábiles durante las 24 horas.",
+            "B. Junto a la acera izquierda los días hábiles entre las 7 y las 21 horas.",
+            "C. Junto a la acera derecha los días hábiles entre las 7 y las 21 horas."
+        ],
+        "answer": "B. Junto a la acera izquierda los días hábiles entre las 7 y las 21 horas.",
+        "image": "images\/avenida_prohibido_estacionar_izquierda.png"
+    },
+    {
+        "id": 186,
+        "question": "La Ley Nº 2148 establece como norma general que en este tipo de calles está prohibido estacionar vehículos...",
+        "options": [
+            "A. Junto a la acera derecha los días hábiles durante las 24 horas.",
+            "B. Junto a la acera izquierda los días hábiles entre las 7 y las 21 horas.",
+            "C. Junto a la acera izquierda todos los días durante las 24 horas."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 187,
+        "question": "En el siguiente espacio, se encuentra permitido detenerse pero no estacionar.",
+        "options": [
+            "A. Verdadero.",
+            "B. Falso."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 188,
+        "question": "En la presente situación, el vehículo señalado no se encuentra en infracción si...",
+        "options": [
+            "A. Permanece de ese modo, de 2 a 5 minutos.",
+            "B. Permanece de ese modo alrededor de 2 minutos, no abandona el vehículo y además, indica su detención con las balizas.",
+            "C. Es una detención previa a la maniobra de estacionamiento."
+        ],
+        "answer": "C. Es una detención previa a la maniobra de estacionamiento.",
+        "image": "images\/detencion_previa_estacionamiento.png"
+    },
+    {
+        "id": 189,
+        "question": "Encender las balizas permite detenerse en doble fila por un lapso de tiempo, entre 2 y 5 minutos.",
+        "options": [
+            "A. Verdadero.",
+            "B. Falso."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 190,
+        "question": "La Ley N° 2148 establece como norma general la prohibición de detenerse de la siguiente forma, excepto:",
+        "options": [
+            "A. Que se trate de una detención para el ascenso o descenso de pasajeros.",
+            "B. Que se trate de una detención previa a la maniobra de estacionamiento.",
+            "C. Ambas respuestas, la A y la B, son correctas."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 191,
+        "question": "¿Está permitida la acción que se presenta en la siguiente imagen?",
+        "options": [
+            "A. Sí, porque tiene las balizas encendidas y no necesita permanecer más de 5 minutos para que descienda un pasajero.",
+            "B. Sí, porque la doble fila está permitida cuando se trata de ascenso y descenso de pasajeros.",
+            "C. No, ya que la doble fila está permitida sólo como detención previa a la maniobra de estacionamiento."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 192,
+        "question": "Si va a detenerse o estacionar en las cercanías de esta esquina, ¿dónde sería correcto hacerlo?",
+        "options": [
+            "A. Detrás de la prolongación de la línea imaginaria de la ochava, de modo que la esquina quede libre, sin obstaculizar la visibilidad de los conductores.",
+            "B. Es indistinto siempre que quede la senda peatonal libre, para no obstaculizar el cruce del peatón.",
+            "C. Dentro de la intersección."
+        ],
+        "answer": "A. Detrás de la prolongación de la línea imaginaria de la ochava, de modo que la esquina quede libre, sin obstaculizar la visibilidad de los conductores.",
+        "image": "images\/ochava.png"
+    },
+    {
+        "id": 193,
+        "question": "Según la Ley Nº 24.449, en el caso de detener un vehículo en esta zona, ¿cuál es la distancia mínima que se debe mantener?",
+        "options": [
+            "A. 5 metros respecto de los rieles.",
+            "B. 2 metros respecto de los rieles.",
+            "C. No existe una distancia mínima."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 194,
+        "question": "¿Este vehículo se encuentra bien estacionado?",
+        "options": [
+            "A. Sí. Al no estar el cordón pintado de amarillo, está habilitado a estacionarse y detenerse.",
+            "B. Sí. Al no estar el cordón pintado de rojo, está habilitado a estacionarse pero no a detenerse.",
+            "C. No, porque debería estar más alejado del cordón (a 20 cm de él)."
+        ],
+        "answer": "C. No, porque debería estar más alejado del cordón (a 20 cm de él).",
+        "image": "images\/estacionamiento_incorrecto.png"
+    },
+    {
+        "id": 195,
+        "question": "¿Qué precauciones se deben tener al dejar estacionado un vehículo en esta situación?",
+        "options": [
+            "A. Orientar las ruedas hacia el cordón de la vereda y dejar la marcha hacia atrás o en posición de estacionamiento en el caso de tener caja automática.",
+            "B. Orientar las ruedas hacia el centro de la calzada y dejar la marcha en primera o en posición de estacionamiento en el caso de tener caja automática.",
+            "C. Orientar las ruedas paralelas al cordón y sin cambio o en posición de estacionamiento en el caso de tener caja automática."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 196,
+        "question": "¿Qué precauciones se deben tener al dejar estacionado un vehículo en esta situación?",
+        "options": [
+            "A. Orientar las ruedas hacia el cordón de la vereda y dejar la marcha hacia atrás o en posición de estacionamiento en el caso de tener caja automática.",
+            "B. Orientar las ruedas hacia el centro de la calzada y dejar la marcha en primera o en posición de estacionamiento en el caso de tener caja automática.",
+            "C. Orientar las ruedas paralelas al cordón y sin cambio o en posición de estacionamiento en el caso de tener caja automática."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 197,
+        "question": "¿Se está habilitado a detener un vehículo en este lugar?",
+        "options": [
+            "Sí, siempre y cuando no entorpezca la circulación.",
+            "No, está prohibido estacionar y detenerse por normativa.",
+            "Si, a menos que haya una señal que lo prohíba expresamente.",
+            "No, salvo que se realice para estacionar, entrar o salir de un garaje (cuando no exista otra posibilidad) o salvar algún obstáculo.",
+            "Sí, se puede realizar en cualquier ocasión pero el trayecto para circular debe ser de pocos metros.",
+            "Sí, siempre que se realice antes de llegar a la mitad de la cuadra y asegurándose de no poner en riesgo al resto de los vehículos."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 198,
+        "question": "Cuando un conductor realiza marcha atrás, ¿qué distancia puede recorrer?",
+        "options": [
+            "A. No debe superar la mitad de una cuadra.",
+            "B. No más de 20 metros.",
+            "C. El recorrido mínimo e indispensable, siempre que se trate de una maniobra de estacionamiento."
+        ],
+        "answer": "C. El recorrido mínimo e indispensable, siempre que se trate de una maniobra de estacionamiento.",
+        "image": ""
+    },
+    {
+        "id": 199,
+        "question": "Si el vehículo que lo precede, circula con estas luces intermitentes encendidas, ¿qué podría estar indicando el conductor?",
+        "options": [
+            "A. Que el vehículo circula lentamente.",
+            "B. Que el vehículo próximamente ingresará a un garage o se detendrá.",
+            "C. Que el vehículo realizará un giro en la próxima intersección."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 200,
+        "question": "¿Qué indica el uso de este tipo de luces?",
+        "options": [
+            "A. Cuando se utilizan por separado sirven para preanunciar maniobras.",
+            "B. Cuando se utilizan a la vez sirven para anunciar situaciones de emergencias o que se está por detener.",
+            "C. Ambas respuestas, la A y la B, son correctas."
+        ],
+        "answer": "C. Ambas respuestas, la A y la B, son correctas.",
+        "image": "images\/luces-intermitentes.png"
+    },
+    {
+        "id": 201,
+        "question": "Si el vehículo de la imagen se dispone a ingresar a un garaje, está anticipando su maniobra,",
+        "options": [
+            "A. Verdadero.",
+            "B. Falso."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 202,
+        "question": "Si el vehículo de la imagen se dispone a ingresar a un garaje ubicado a su derecha, está anticipando su maniobra utilizando las luces correctas.",
+        "options": [
+            "A. Verdadero.",
+            "B. Falso."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 203,
+        "question": "El ingreso hacia un garaje o estacionamiento, ¿cómo debe ser indicado por el conductor?",
+        "options": [
+            "A. Con la luz de giro hacia el lado donde se irá a ingresar.",
+            "B. Con la luz de giro hacia el lado opuesto donde se irá a ingresar.",
+            "C. Con las luces intermitentes (balizas)."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 204,
+        "question": "¿Son válidas este tipo de señas?",
+        "options": [
+            "A. Como acompañamiento al uso de balizas y\/o en caso de emergencia.",
+            "B. Nunca.",
+            "C. Sólo cuando se utilicen en calles."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 205,
+        "question": "Si usted está conduciendo y va a girar al llegar a una intersección, debe anticipar su maniobra utilizando la luz de giro correspondiente por lo menos...",
+        "options": [
+            "A. 20 metros antes de realizar la maniobra.",
+            "B. 10 metros antes de realizar la maniobra.",
+            "C. 30 metros antes de realizar la maniobra."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 206,
+        "question": "Para realizar correctamente un giro en una intersección se debe indicar...",
+        "options": [
+            "A. Tocando bocina.",
+            "B. Utilizando la luz de giro del lado correspondiente, al menos 30 metros antes.",
+            "C. Utilizando ambos giros, metros antes de llegar a la intersección."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 207,
+        "question": "Circular con la luz alta encendida está prohibido en zonas urbanas.",
+        "options": [
+            "A. Verdadero.",
+            "B. Falso."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 208,
+        "question": "El vehículo, señalado con un círculo rojo, circula utilizando las luces correctas.",
+        "options": [
+            "A. Verdadero.",
+            "B. Falso."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 209,
+        "question": "Para circular de noche por una calle de la Ciudad de Buenos Aires, ¿qué luces deben utilizarse?",
+        "options": [
+            "A. Las bajas.",
+            "B. Las altas.",
+            "C. Las de posición solamente."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 210,
+        "question": "Al observar las luces de este vehículo, ¿qué significado tienen en cuanto al sentido de circulación?",
+        "options": [
+            "A. Que está circulando en mí mismo sentido.",
+            "B. Que está circulando en el sentido contrario al mío.",
+            "C. No indican sentido de circulación sino que está descompuesto."
+        ],
+        "answer": "A. Que está circulando en mí mismo sentido.",
+        "image": "images\/mismo_sentido_circulacion.png"
+    },
+    {
+        "id": 211,
+        "question": "¿Para qué sirven estas luces intermitentes?",
+        "options": [
+            "A. Para advertir a los demás conductores, frente a malas condiciones climáticas, que el vehículo circula a baja velocidad.",
+            "B. Para señalizar y advertir a los demás conductores que el vehículo se encuentra detenido o próximo a una maniobra de detención, estacionamiento o emergencia.",
+            "C. Ambas respuestas, A y B, son correctas."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 212,
+        "question": "Es obligatoria la circulación con luces bajas encendidas las 24 horas en...",
+        "options": [
+            "A. Todas las autopistas.",
+            "B. Avenida Gral. Paz, Lugones e Intendente Cantilo.",
+            "C. Ambas respuestas, la A y B, son correctas."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 213,
+        "question": "Si al circular por la siguiente arteria, se ve obligado a detener en la banquina, ¿qué luces debe colocar?",
+        "options": [
+            "A. Luces altas y giro.",
+            "B. Luces reglamentarias y balizas.",
+            "C. Luces antinieblas."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 214,
+        "question": "Según la Ley Nº 2148, ¿está permitido colocar a un automóvil particular luces adicionales?",
+        "options": [
+            "A. Está permitido el agregado de dos faros rompeniebla y de hasta dos faros elevados con luces de freno.",
+            "B. Sí. Se puede agregar las luces que se deseen ya que cuanto más capacidad de iluminación tenga el vehículo, mejor visibilidad tendrá el conductor.",
+            "C. No, está prohibido agregar cualquier tipo de luz adicional. Sólo se podrá reponer las que traiga de fábrica, en caso de destrucción."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 215,
+        "question": "¿Qué significado tiene el color de las luces encendidas que se indican en la imagen?",
+        "options": [
+            "A. Al estar ubicada en la parte posterior del vehículo, el color blanco es para diferenciarla de las luces de freno, posición y giro.",
+            "B. Al ser de color blanco se obtiene mejor visión cuando la maniobra de retroceso se debe realizar de noche o en condiciones de poca visibilidad.",
+            "C. Indica el sentido de circulación. La luz blanca significa que el vehículo circula en sentido contrario al del vehículo rojo que está detrás de él."
+        ],
+        "answer": "C. Indica el sentido de circulación. La luz blanca significa que el vehículo circula en sentido contrario al del vehículo rojo que está detrás de él.",
+        "image": "images\/sentido_circulacion.png"
+    },
+    {
+        "id": 216,
+        "question": "El sistema de luces que posee un vehículo, además de iluminar, brinda información que permite la comunicación entre vehículos y también peatones.",
+        "options": [
+            "A. Verdadero.",
+            "B. Falso."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 217,
+        "question": "¿A qué se denomina “aquaplaning”?",
+        "options": [
+            "A. Cuando la cantidad de agua caída en una lluvia es abundante.",
+            "B. A la pérdida de adherencia del neumático al piso a causa de la capa de agua acumulada en el pavimento, que es mayor a la cantidad que se puede expulsar a través de los dibujos de los neumáticos.",
+            "C. Al estado resbaladizo en el que se encuentra la calzada luego de una llovizna."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 218,
+        "question": "En cuanto a la velocidad frente a esta situación, ¿qué debería considerar un conductor?",
+        "options": [
+            "A. Debería circular a la mitad de la velocidad máxima establecida por Ley.",
+            "B. Debería adecuar la velocidad de acuerdo a las condiciones climáticas y de dicha vía de circulación.",
+            "C. Lo único que debería hacer es respetar es la velocidad máxima de la arteria por la que circula."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 219,
+        "question": "¿Cómo se define el efecto que ocurre en la siguiente imagen?",
+        "options": [
+            "A. Aquaplaning.",
+            "B. Off tracking."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 220,
+        "question": "Cuando hay agua en el camino, debe reducir su velocidad para evitar…",
+        "options": [
+            "A. Desgastar las llantas.",
+            "B. Sobrecalentar las llantas.",
+            "C. El aquaplaning."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 221,
+        "question": "Si la calzada está mojada y hay charcos, ¿pueden perder eficacia los frenos?",
+        "options": [
+            "A. No, al contrario, se mejora la adherencia porque los neumáticos se limpian.",
+            "B. Sí, porque al mojarse pueden no funcionar eficazmente.",
+            "C. No, porque justamente los frenos sirven para contrarrestar los efectos de la calzada resbaladiza."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 222,
+        "question": "Frente a esta condición climática, ¿se deben encender las luces bajas?",
+        "options": [
+            "A. Sí, siempre que está disminuida la visibilidad.",
+            "B. No, porque las luces sólo deben utilizarse por la noche.",
+            "C. Sí, pero sólo en rutas."
+        ],
+        "answer": "A. Sí, siempre que está disminuida la visibilidad.",
+        "image": "images\/luces_bajas.png"
+    },
+    {
+        "id": 223,
+        "question": "Al conducir por un largo lapso de tiempo y en esta condición climática…",
+        "options": [
+            "A. Es menos probable que aparezca la fatiga, ya que aumenta la atención.",
+            "B. Es necesario descansar con más frecuencia, para evitar la fatiga.",
+            "C. No influye en la aparición de fatiga, siempre y cuando se mantenga una velocidad prudente."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 224,
+        "question": "Bajo esta condición climática, ¿es recomendable aumentar la distancia de seguridad y reducir la velocidad?",
+        "options": [
+            "A. No, al reducir la velocidad, mayor es la proporción de agua en el asfalto.",
+            "B. Sí, con lluvia la adherencia es menor.",
+            "C. No. La distancia de seguridad debe ser siempre la misma."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 225,
+        "question": "Conducir de noche aumenta el riesgo de sufrir un incidente.",
+        "options": [
+            "A. Verdadero.",
+            "B. Falso."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 226,
+        "question": "Cuando conduce bajo esta condición climática, ¿a cuánto se debe incrementar la regla de 2 segundos en la distancia de seguridad?",
+        "options": [
+            "A. 4 segundos.",
+            "B. 3 segundos.",
+            "C. 5 segundos."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 227,
+        "question": "Al conducir sobre una calzada en estas condiciones, la distancia de frenado será...",
+        "options": [
+            "A. Igual que cuando la calzada se encuentra seca.",
+            "B. Menor que cuando la calzada se encuentra seca.",
+            "C. Mayor que cuando la calzada se encuentra seca."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 228,
+        "question": "En estas condiciones, ¿una incorrecta regulación de la altura de las luces bajas puede producir",
+        "options": [
+            "A. Sí, porque este efecto se produce por cambios bruscos en la intensidad de la luz.",
+            "B. No, porque este efecto se produce sólo por el uso de la luz alta.",
+            "C. No, porque este efecto se produce en rutas con poca iluminación."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 229,
+        "question": "¿Cuál es el límite de velocidad máxima en esta situación?",
+        "options": [
+            "A. 60 km\/h.",
+            "B. 80 km\/h.",
+            "C. 40 km\/h."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 230,
+        "question": "Ante la siguiente situación, ¿qué es lo que se recomienda hacer?",
+        "options": [
+            "A. Utilizar las luces rompeniebla, lo cual es suficiente porque permite ampliar la visibilidad del conductor.",
+            "B. Conducir con ambas manos en el volante, reducir la velocidad, aumentar la distancia entre vehículos y utilizar las luces correspondientes del vehículo.",
+            "C. Detenerse en la banquina hasta que levante el banco de niebla."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 231,
+        "question": "Con estas condiciones climáticas, ¿qué luces debe utilizar para poder circular en esta ruta?",
+        "options": [
+            "A. Las luces altas, durante todo el recorrido mientras continúe la niebla.",
+            "B. Las luces bajas y las rompeniebla (en el caso de tenerlas).",
+            "C. Las luces bajas, las rompenieblas (en caso de tenerlas) y las balizas."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 232,
+        "question": "¿En qué caso deberán utilizarse estas luces?",
+        "options": [
+            "A. Únicamente de noche y por una vía sin asfaltar.",
+            "B. Sólo por vías sin banquina.",
+            "C. En vías afectadas por niebla, en cualquier horario."
+        ],
+        "answer": "C. En vías afectadas por niebla, en cualquier horario.",
+        "image": "images\/rompeniebla.png"
+    },
+    {
+        "id": 233,
+        "question": "Si se encuentra en esta vía bajo estas condiciones climáticas, ¿lo más conveniente es detenerse en la banquina?",
+        "options": [
+            "A. Sí, cuando el banco de niebla es muy denso.",
+            "B. Sí, siempre y cuando se coloquen las luces altas para ser más visibles.",
+            "C. No. Si no hay posibilidad de circular, debe alejarse lo más posible de la calzada y de la banquina."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 234,
+        "question": "La niebla, como factor de riesgo, produce modificaciones en…",
+        "options": [
+            "A. El campo visual del conductor, su percepción del entorno, la capacidad lumínica del vehículo y la adherencia de las cubiertas.",
+            "B. El campo visual del conductor y la capacidad lumínica del vehículo.",
+            "C. Sólo afecta la capacidad lumínica del vehículo."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 235,
+        "question": "Se deben utilizar balizas mientras se conduce bajo estas condiciones climáticas.",
+        "options": [
+            "A. Verdadero.",
+            "B. Falso."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 236,
+        "question": "En condiciones de viento fuerte, es recomendable realizar los sobrepasos de un camión con una diferencia de velocidad no demasiado elevada.",
+        "options": [
+            "A. Verdadero.",
+            "B. Falso."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 237,
+        "question": "Si ud. circula por la ruta y observa esta situación, debe…",
+        "options": [
+            "A. Aumentar la velocidad para sobrepasar al animal rápidamente.",
+            "B. Usar la bocina para ahuyentar al animal y mantener su velocidad.",
+            "C. Reducir la velocidad y si es necesario detenerse."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 238,
+        "question": "¿Es seguro conducir con este tipo de calzado?",
+        "options": [
+            "A. Es indistinto mientras que no resbalen.",
+            "B. Sólo puede verse afectada la conducción en viajes largos.",
+            "C. No, sólo un calzado sujeto al pie brinda seguridad en la conducción."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 239,
+        "question": "Según la Ley N° 2148, un vehículo que no está destinado al servicio de emergencia, en caso de extrema necesidad, ¿puede realizar un servicio similar al que efectúan éstos?",
+        "options": [
+            "A. Sí, debiendo advertirlo encendiendo las balizas, empleando la bocina en forma intermitente y agitando un paño.",
+            "B. Sí. El conductor de dicho vehículo deberá sacar un brazo por la ventanilla y agitarlo reiteradamente para indicarle al resto de los usuarios de la vía la situación en la que se encuentra.",
+            "C. No, los servicios de emergencia sólo pueden ser efectuados por los vehículos habilitados para este fin."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 240,
+        "question": "Si el conductor de un vehículo circula con las balizas encendidas, toca repetidamente la bocina y el acompañante saca el brazo agitando un pañuelo. ¿Qué está indicando?",
+        "options": [
+            "A. Que el vehículo tiene un desperfecto.",
+            "B. Que se encuentra en emergencia, transportando a una persona en grave estado de salud.",
+            "C. Ambas respuestas, la A y la B, son correctas."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 241,
+        "question": "Si al conducir por una autopista advierte que el vehículo presenta una falla grave, pero a pesar de ella puede seguir circulando; ¿qué se recomienda hacer en estos casos?",
+        "options": [
+            "A. Seguir circulando por la autopista pero por el carril de desaceleración, destinado a los vehículos lentos.",
+            "B. Circular por el carril derecho y en la próxima salida abandonar la autopista para llamar al auxilio del vehículo.",
+            "C. Continuar a baja velocidad, manteniéndose en el carril, independientemente de cuál fuera."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 242,
+        "question": "¿Qué vehículo puede realizar el acarreo de otro en esta vía?",
+        "options": [
+            "A. Cualquier vehículo que posea potencia suficiente para remolcar a otro vehículo y un elemento para sujetarlo firmemente.",
+            "B. Cualquier vehículo utilizando la cuarta de enganche para que quede sujeto firmemente sin riesgo.",
+            "C. Sólo los vehículos destinados a ese fin."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 243,
+        "question": "En este tipo de vía, ¿está permitido remolcar con su automóvil particular a otro que se encuentra descompuesto?",
+        "options": [
+            "A. Sí, ya que es riesgoso que quede detenido pero sólo puede hacerse hasta el lugar más próximo donde pueda quedar inmovilizado.",
+            "B. Sí, pero sólo si soy titular de una licencia que autoriza a conducir vehículos con remolque.",
+            "C. No, sólo pueden hacerlo los vehículos autorizados a tal fin."
+        ],
+        "answer": "C. No, sólo pueden hacerlo los vehículos autorizados a tal fin.",
+        "image": "images\/remolque.png"
+    },
+    {
+        "id": 244,
+        "question": "¿A qué se denomina conducción preventiva?",
+        "options": [
+            "A. A controlar el buen funcionamiento del vehículo, los niveles de combustible, aceite e inflado de neumáticos.",
+            "B. A adoptar conductas cautelosas al conducir, que consideran la responsabilidad por los actos que se llevan a cabo y a anticipar la conducta de los demás.",
+            "C. A realizar cursos viales cada seis meses."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 245,
+        "question": "Una conducción preventiva o anticipada prevé que todos podemos cometer errores, a pesar de conocer la normativa y la concientización gubernamental.",
+        "options": [
+            "A. Verdadero.",
+            "B. Falso."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 246,
+        "question": "¿A qué se denomina conducción eficiente?",
+        "options": [
+            "A. A una conducción que disminuya los riesgos de seguridad vial y logre un menor consumo de combustible.",
+            "B. A una conducción que logre llegar a destino en el menor tiempo posible.",
+            "C. A una conducción que mantenga durante todo el trayecto la misma velocidad."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 247,
+        "question": "De los factores citados, ¿cuál interviene en el exceso de consumo de combustible?",
+        "options": [
+            "A. La resistencia aerodinámica.",
+            "B. La velocidad.",
+            "C. Ambas respuestas, A y B, son correctas."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 248,
+        "question": "De acuerdo a la Ley N°2148 durante la siguiente circunstancia, ¿qué acción está prohibida realizar?",
+        "options": [
+            "A. Ubicarse cerca del surtidor.",
+            "B. Dejar el motor y las luces encendidas.",
+            "C. Sólo dejar el motor encendido."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 249,
+        "question": "Según la Ley 2148, ¿este vehículo está cargando combustible de manera correcta?",
+        "options": [
+            "A. Sí, ya que no se observa al conductor utilizar el celular que es la única prohibición al respecto.",
+            "B. No, ya que por normativa no debe cargarse combustible con luces y motor encendido.",
+            "C. La Ley no se expresa sobre esta situación."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 250,
+        "question": "¿Para qué sirve esta varilla metálica?",
+        "options": [
+            "A. Para comprobar la temperatura del aceite.",
+            "B. Para comprobar el nivel del aceite.",
+            "C. Para comprobar la presión del aceite y del líquido de frenos."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 251,
+        "question": "Es importante realizar un correcto mantenimiento vehicular porque...",
+        "options": [
+            "A. Evita desperfectos del motor y ayuda a reducir el consumo de combustible.",
+            "B. Ayuda a reducir el factor de riesgo vehicular involucrado en los siniestros viales.",
+            "C. Ambas respuestas, A y B, son correctas."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 252,
+        "question": "Con respecto al consumo de combustible, ¿qué consecuencias trae circular de la siguiente forma?",
+        "options": [
+            "A. Aumenta el consumo de combustible porque el vehículo se vuelve más ligero.",
+            "B. Incrementa la resistencia del viento y con ello, aumenta el consumo de combustible.",
+            "C. Es indistinto donde se ubique la carga, no afecta al consumo de combustible."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 253,
+        "question": "¿Con qué se lubrica un motor?",
+        "options": [
+            "A. Opción A.",
+            "B. Opción B.",
+            "C. Opción C."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 254,
+        "question": "Si los espejos retrovisores de su vehículo están bien orientados, igualmente es posible que se",
+        "options": [
+            "A. Verdadero.",
+            "B. Falso."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 255,
+        "question": "¿Cómo se pueden reducir los puntos ciegos al conducir un vehículo?",
+        "options": [
+            "A. Acomodar correctamente los espejos retrovisores antes de iniciar la marcha. Mientras se circula, además de revisar los espejos retrovisores, utilizar la visión periférica dando vistazos por encima de los hombros cuando sea necesario.",
+            "B. Antes de realizar una maniobra se debe disminuir la velocidad de circulación, colocar la luz de giro y mirar por los espejos realizando un pequeño movimiento corporal hacia adelante para ampliar el ángulo de visión.",
+            "C. Ambas respuestas, A y B, son correctas."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 256,
+        "question": "¿A qué se llama “Punto Ciego”?",
+        "options": [
+            "A. Al área de visión del entorno, a la que el conductor no tiene acceso ya sea de manera directa o porque los espejos retrovisores no la reflejan.",
+            "B. Sólo al área de visión que no es cubierta por los espejos retrovisores.",
+            "C. Al punto imaginario ubicado en el horizonte de una ruta."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 257,
+        "question": "Para realizar una conducción segura, ¿cuándo es recomendable verificar la orientación de los espejos retrovisores?",
+        "options": [
+            "A. Antes de iniciar la marcha.",
+            "B. Durante la conducción, para poder hacer una prueba real.",
+            "C. Con el vehículo inmovilizado y el conductor fuera del mismo."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 258,
+        "question": "Indique cuál de estas imágenes muestra la manera correcta de colocar el espejo retrovisor:",
+        "options": [
+            "A. Imagen A.",
+            "B. Imagen B.",
+            "C. Ambas respuestas, la A y la B, son correctas."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 259,
+        "question": "Todos los cristales de un vehículo deben garantizar visibilidad...",
+        "options": [
+            "A. Solamente de adentro del automóvil hacia afuera.",
+            "B. Desde adentro hacia fuera y de afuera hacia adentro del vehículo.",
+            "C. El único cristal que debe garantizar plena y total visibilidad es el parabrisas."
+        ],
+        "answer": "B. Desde adentro hacia fuera y de afuera hacia adentro del vehículo.",
+        "image": ""
+    },
+    {
+        "id": 260,
+        "question": "En cuanto al grado o tono de color que pueden tener los cristales de un automóvil, ¿qué establece la ley 2148, con respecto a su control en la vía pública?",
+        "options": [
+            "A. Para medir el grado de tonalidad debe efectuarse una prueba colorimétrica mediante un dispositivo portátil reglamentado debidamente.",
+            "B. Se deben distinguir los ocupantes del vehículo a corta distancia.",
+            "C. Se debería poder observar las facciones del conductor a una distancia mínima de 15 metros."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 261,
+        "question": "¿Qué se entiende por habitáculo?",
+        "options": [
+            "A. Al espacio a ser ocupado por el conductor y los pasajeros.",
+            "B. Al lugar en el cual se transporta el equipaje (Baúl).",
+            "C. Comprende a todo el vehículo en general."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 262,
+        "question": "¿Cómo deben encontrarse los neumáticos para comprobar la correcta presión de aire?",
+        "options": [
+            "A. Fríos.",
+            "B. Calientes.",
+            "C. Es indistinto, al ser de caucho se mantienen aislados de la temperatura."
+        ],
+        "answer": "A. Fríos.",
+        "image": ""
+    },
+    {
+        "id": 263,
+        "question": "¿En qué momento es necesario renovar el siguiente elemento de seguridad? Cuando la profundidad del dibujo es menor de…",
+        "options": [
+            "A. 1,6 mm.",
+            "B. 2 mm.",
+            "C. 3 mm."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 264,
+        "question": "¿Cuál es la correcta presión de los neumáticos de un automóvil particular?",
+        "options": [
+            "A. 28 lbs.",
+            "B. La que indique el manual del usuario de ese automóvil.",
+            "C. 30 lbs."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 265,
+        "question": "Si al circular se presenta la siguiente situación, ¿cuál es la acción que se recomienda realizar?",
+        "options": [
+            "A. Frenar inmediatamente.",
+            "B. Desacelerar rápidamente y frenar.",
+            "C. Desacelerar lentamente y sujetar el volante."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 266,
+        "question": "Si el sistema de amortiguación delantero de su vehículo se encuentra en mal estado, ¿puede afectar esta anomalía la conducción?",
+        "options": [
+            "A. No, porque al ser el sistema de suspensión delantero el deteriorado, éste no influirá en la conducción.",
+            "B. Sí, puede afectar al correcto control del vehículo.",
+            "C. No, porque si se encuentra correctamente la suspensión trasera, ésta asegurará el contacto adecuado de las ruedas con la calzada."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 267,
+        "question": "Según las Leyes N° 2.148 y 24.449, ¿qué ítem enumera los elementos de seguridad obligatorios que se deben llevar en un vehículo?",
+        "options": [
+            "A. Los elementos A, B y D.",
+            "B. Los elementos B, C y D.",
+            "C. Los elementos A, D y E."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 268,
+        "question": "El siguiente elemento de seguridad, está correctamente ubicado.",
+        "options": [
+            "A. Verdadero.",
+            "B. Falso."
+        ],
+        "answer": "B. Falso.",
+        "image": "images\/extintor_falso.png"
+    },
+    {
+        "id": 269,
+        "question": "El siguiente elemento de seguridad, está correctamente ubicado.",
+        "options": [
+            "A. Verdadero.",
+            "B. Falso."
+        ],
+        "answer": "A. Verdadero.",
+        "image": "extintor_verdadero.png"
+    },
+    {
+        "id": 270,
+        "question": "¿En qué ocasiones se permite el uso de la bocina?",
+        "options": [
+            "A. Sólo para advertir una situación potencialmente de peligro.",
+            "B. Sólo para advertir de un sobrepaso.",
+            "C. Ambas respuestas, la A y la B, son incorrectas."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 271,
+        "question": "Los objetos sueltos como lentes, celular, llaves o similares resultan muy peligrosos en caso de incidentes o maniobras bruscas, porque pueden ocasionar una lesión grave producto de la energía cinética que poseen.",
+        "options": [
+            "A. Verdadero.",
+            "B. Falso."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 272,
+        "question": "Al transportar cualquier elemento, éste debe ubicarse de modo que no perturbe la visibilidad, afecte peligrosamente las condiciones aerodinámicas del vehículo, oculte luces o sobresalga de los límites permitidos.",
+        "options": [
+            "A. Verdadero.",
+            "B. Falso."
+        ],
+        "answer": "A. Verdadero.",
+        "image": ""
+    },
+    {
+        "id": 273,
+        "question": "¿En qué parte del vehículo es conveniente poner el equipaje?",
+        "options": [
+            "A. Lo más pesado en el fondo del baúl, cerca del centro del auto. Eso ayuda a la estabilidad direccional y al comportamiento en las curvas.",
+            "B. Lo más pesado en el techo del vehículo, sujeto con sogas. Eso ayuda al centro de gravedad.",
+            "C. Lo más pesado en los asientos traseros (si es que se viaja sin ocupantes en esa zona). Eso ayuda a la estabilidad direccional."
+        ],
+        "answer": "A. Lo más pesado en el fondo del baúl, cerca del centro del auto. Eso ayuda a la estabilidad direccional y al comportamiento en las curvas.",
+        "image": ""
+    },
+    {
+        "id": 274,
+        "question": "Según la Ley N° 2148, ¿es obligatorio llevar un chaleco de material reflectivo?",
+        "options": [
+            "A. No es obligatorio pero es recomendable llevarlo por sí se necesita utilizarlo frente a algún desperfecto mecánico.",
+            "B. Sí, es obligatorio y puede ser llevado en cualquier parte del vehículo.",
+            "C. Sí, es obligatorio y debe ser llevado dentro del habitáculo para poder utilizarlo en caso de necesitar descender a la calzada, frente a alguna causa de fuerza mayor."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 275,
+        "question": "¿Quién es el responsable frente a la autoridad de control, si uno de los pasajeros del automóvil no lleva puesto el cinturón de seguridad?",
+        "options": [
+            "A. El tomador del seguro.",
+            "B. El pasajero, si es mayor de edad.",
+            "C. El conductor."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 276,
+        "question": "Este elemento de seguridad pasiva sirve para reducir el daño producido a los ocupantes de un vehículo al momento de un siniestro.",
+        "options": [
+            "A. Verdadero.",
+            "B. Falso."
+        ],
+        "answer": "A. Verdadero.",
+        "image": "images\/airbag.png"
+    },
+    {
+        "id": 277,
+        "question": "Este elemento de seguridad...",
+        "options": [
+            "A. Permite prescindir del uso del cinturón de seguridad.",
+            "B. Complementa el uso del cinturón de seguridad.",
+            "C. Es incompatible con el uso del cinturón de seguridad."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 278,
+        "question": "Durante un siniestro, si el conductor del vehículo no lleva puesto el cinturón de seguridad, el airbag...",
+        "options": [
+            "A. Le salvará la vida ya que puede sustituir al cinturón de seguridad.",
+            "B. Evitará que sufra lesiones, siempre y cuando el siniestro se produzca a menos de 80 km\/h.",
+            "C. Puede provocar lesiones graves."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 279,
+        "question": "Según la Ley Nº 2148, ¿es correcto que un niño de 11 años utilice un Sistema de Retención Infantil, en este asiento central?",
+        "options": [
+            "A. Sí, ya que por su edad debe utilizarlo y las características del cinturón de seguridad (3 puntos) permite ajustarlo correctamente.",
+            "B. No, sólo puede utilizar el sistema de Retención Infantil en asientos laterales.",
+            "C. Es indistinto, ya que al tener más de 10 años no es obligatorio que utilice el Sistema de Retención Infantil."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 280,
+        "question": "Según Ley N° 2148, ¿cuál es la edad mínima permitida para viajar en el asiento delantero de acompañante en un auto?",
+        "options": [
+            "A. 10 años.",
+            "B. 11 años.",
+            "C. 12 años."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 281,
+        "question": "¿Es correcta la colocación del dispositivo de retención infantil en este vehículo?",
+        "options": [
+            "A. Sí, salvo en rutas nacionales.",
+            "B. Sí, siempre y cuando esté debidamente ajustado.",
+            "C. No, ya que estos dispositivos deben ir colocados en los asientos traseros."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 282,
+        "question": "En la siguiente imagen, ¿es correcta la colocación del dispositivo de retención infantil para un niño de 7 años?",
+        "options": [
+            "A. Sí, ya que se encuentra bien ajustado y en el asiento trasero.",
+            "B. No, ya que la orientación “a contra marcha” de los SRI es sólo para los grupos 0 y 0+ y 1 de SRI según indique su fabricante y este niño supera la edad para esos grupos.",
+            "C. Sí, ya que la orientación “a contra marcha” reduce el efecto “latigazo” en caso de un siniestro."
+        ],
+        "answer": "B. No, ya que la orientación “a contra marcha” de los SRI es sólo para los grupos 0 y 0+ y 1 de SRI según indique su fabricante y este niño supera la edad para esos grupos.",
+        "image": "images\/sri-nino-7-anos.png"
+    },
+    {
+        "id": 283,
+        "question": "¿Es correcta la manera en que utiliza el Sistema de Retención Infantil (SRI) esta niña?",
+        "options": [
+            "A. Sí, ya que se encuentra sentada en un SRI, en el asiento trasero.",
+            "B. No, ya que la niña debería ubicarse “a contra marcha” para reducir el efecto “latigazo”.",
+            "C. No, ya que la niña no utiliza el cinturón de seguridad del SRI."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 284,
+        "question": "El apoyacabeza está correctamente ubicado en función del conductor.",
+        "options": [
+            "A. Verdadero.",
+            "B. Falso."
+        ],
+        "answer": "A. Verdadero.",
+        "image": "images\/apoyacabeza.png"
+    },
+    {
+        "id": 285,
+        "question": "¿Es obligatoria la utilización de este elemento en todos los asientos del automóvil?",
+        "options": [
+            "A. Sí. Lo establece la normativa para evitar lesiones graves en la zona cervical.",
+            "B. No en todos, para los asientos traseros no cumplen ninguna función.",
+            "C. No, ya que no forma parte de la seguridad activa ni pasiva de los vehículos."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 286,
+        "question": "Frente a un siniestro, ¿qué puede evitar este elemento si está correctamente ubicado?",
+        "options": [
+            "A. Nada en especial, dado que sólo es un elemento de confort.",
+            "B. Lesiones en la zona cervical.",
+            "C. Lesiones en el tórax."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 287,
+        "question": "¿Todos los ocupantes del vehículo viajan de manera correcta?",
+        "options": [
+            "A. Sí, ya que la obligación del uso del cinturón de seguridad alcanza sólo al conductor.",
+            "B. Sí, ya que la obligación del uso del cinturón de seguridad alcanza sólo a las personas que se trasladen en los asientos delanteros.",
+            "C. No, porque la obligación del uso del cinturón de seguridad es para todas las personas transportadas."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 288,
+        "question": "Luego de un largo viaje en ruta, realizó una parada y le faltan muy pocos kilómetros para llegar a destino, ¿es necesario que todos los ocupantes vuelvan a ponerse el cinturón de seguridad?",
+        "options": [
+            "A. No, sólo es obligatorio para los que se ubiquen en los asientos delanteros.",
+            "B. No, porque se está por llegar a destino.",
+            "C. Sí, porque su uso es obligatorio para todos los ocupantes."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 289,
+        "question": "¿Cuál de estas imágenes muestra el uso adecuado del cinturón de seguridad durante el embarazo?",
+        "options": [
+            "A. Imagen A.",
+            "B. Imagen B."
+        ],
+        "answer": "B. Imagen B.",
+        "image": "images\/cinturon-embarazo.png"
+    },
+    {
+        "id": 290,
+        "question": "Según Ley N° 2148, ¿en qué plazas deben viajar los mayores de 12 años y con altura igual o superior a 1.50 mts.?",
+        "options": [
+            "A. En cualquier asiento pero siempre con el cinturón de seguridad debidamente sujeto.",
+            "B. Sólo en las plazas traseras con cinturón de seguridad debidamente sujeto.",
+            "C. Sólo en dispositivo de retención infantil correspondiente a peso y talla, debidamente homologado."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 291,
+        "question": "¿Esta persona tiene el cinturón correctamente colocado?",
+        "options": [
+            "A. No, porque pasa por el abdomen y debería hacerlo por los huesos de la cadera.",
+            "B. No, porque pasa por el abdomen y debería hacerlo por los muslos.",
+            "C. Sí, porque pasa por la clavícula y el abdomen."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 292,
+        "question": "¿Cuál es la correcta posición del uso de la banda inferior del cinturón de seguridad de tres puntas?",
+        "options": [
+            "A. Opción A.",
+            "B. Opción B.",
+            "C. Ambas opciones, A y B, son correctas."
+        ],
+        "answer": "A. Opción A.",
+        "image": "images\/cinturon-seguridad.png"
+    },
+    {
+        "id": 293,
+        "question": "Los ocupantes de este vehículo ¿viajan de manera segura?",
+        "options": [
+            "A. Sí, ya que las personas se encuentran con cinturón de seguridad.",
+            "B. No, ya que por normativa no está permitido trasladar mascotas en un automóvil particular.",
+            "C. No, ya que las mascotas deben ser transportadas en los asientos traseros sujetos con arnés o sistema de retención correspondiente."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 294,
+        "question": "Determine qué indica la señal que a continuación se presenta:",
+        "options": [
+            "A. Senda peatonal.",
+            "B. Personas trabajando.",
+            "C. Cruce peatonal de máximo peligro."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 295,
+        "question": "¿Qué indica esta señal?",
+        "options": [
+            "A. Prohibido estacionar por la existencia de un aeropuerto cercano.",
+            "B. Vuelos a baja altura de aviones sobre la vía, por la proximidad de aeródromo o aeropuerto.",
+            "C. Prohibido estacionar y detenerse por la existencia de un aeropuerto cercano."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 296,
+        "question": "Determine qué indica la señal que a continuación se presenta:",
+        "options": [
+            "A. Proximidad de bosques.",
+            "B. Zonas de palmeras.",
+            "C. Vientos fuertes laterales."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 297,
+        "question": "Determine qué indica la señal que a continuación se presenta:",
+        "options": [
+            "A. Cruce de jinetes.",
+            "B. Prohibición de circular con animales.",
+            "C. Camino peligroso por presencia de animales sueltos."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 298,
+        "question": "Determine qué indica la señal que a continuación se presenta:",
+        "options": [
+            "A. Camino resbaladizo.",
+            "B. Camino sinuoso.",
+            "C. Camino cuesta arriba."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 299,
+        "question": "Determine qué indica la señal que a continuación se presenta:",
+        "options": [
+            "A. Aproximación a un puente levadizo, rotatorio o flotante.",
+            "B. Presencia de un puente de menor ancho que el resto de la vía.",
+            "C. Proximidad de un paso a nivel."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 300,
+        "question": "Determine qué indica la señal que a continuación se presenta:",
+        "options": [
+            "A. Inicio de doble mano.",
+            "B. Estrechamiento (en una sola mano).",
+            "C. Encrucijada (bifurcación)."
+        ],
+        "answer": "C. Encrucijada (bifurcación).",
+        "image": "images\/senales\/encrucijada-bifurcacion.png"
+    },
+    {
+        "id": 301,
+        "question": "Determine qué indica la señal que a continuación se presenta:",
+        "options": [
+            "A. Inicio de doble mano.",
+            "B. Encrucijada (bifurcación).",
+            "C. Estrechamiento (en una sola mano)."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 302,
+        "question": "Determine qué indica la señal que a continuación se presenta:",
+        "options": [
+            "A. Túnel.",
+            "B. Puente angosto.",
+            "C. Altura mínima."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 303,
+        "question": "Determine qué indica la señal que a continuación se presenta:",
+        "options": [
+            "A. Encrucijada.",
+            "B. Cruce de caminos.",
+            "C. Incorporación de tránsito lateral."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 304,
+        "question": "Determine qué indica la señal que a continuación se presenta:",
+        "options": [
+            "A. Inicio de doble circulación.",
+            "B. Calzada dividida.",
+            "C. Camino sinuoso."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 305,
+        "question": "Determine qué indica la señal que a continuación se presenta:",
+        "options": [
+            "A. Rotonda.",
+            "B. Peligro extremo de rotonda.",
+            "C. Preferencia de avance."
+        ],
+        "answer": "A. Rotonda.",
+        "image": "images\/senales\/rotonda.png"
+    },
+    {
+        "id": 306,
+        "question": "¿Qué indica esta señal preventiva?",
+        "options": [
+            "A. Indica que de la elevación próxima a la ruta, pueden desprenderse rocas o partes que ruedan sobre la calzada.",
+            "B. Indica que circulamos por una zona selvática.",
+            "C. Indica que por la vía en la que se circula, la calzada presenta irregularidades."
+        ],
+        "answer": "A. Indica que de la elevación próxima a la ruta, pueden desprenderse rocas o partes que ruedan sobre la calzada.",
+        "image": "images\/senales\/desprendimiento-rocas.png"
+    },
+    {
+        "id": 307,
+        "question": "Determine qué indica la señal que a continuación se presenta:",
+        "options": [
+            "A. Niños jugando.",
+            "B. Zona escolar.",
+            "C. Calle peatonal."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 308,
+        "question": "Determine qué indica la señal que a continuación se presenta:",
+        "options": [
+            "A. Estrechamiento (en las dos manos).",
+            "B. Calzada dividida.",
+            "C. Inicio doble mano."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 309,
+        "question": "Determine qué indica la señal que a continuación se presenta:",
+        "options": [
+            "A. Estrechamiento (en una mano).",
+            "B. Calzada dividida.",
+            "C. Estrechamiento (en las dos manos)."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 310,
+        "question": "Determine qué indica la señal vertical que a continuación se presenta:",
+        "options": [
+            "A. Cruce de peatones (Peligro máximo).",
+            "B. Peatones a la izquierda.",
+            "C. Prohibición de circular. Zona exclusiva peatonal."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 311,
+        "question": "¿Cuál de estas señales indica “Cruce de Peatones (máximo peligro)”?",
+        "options": [
+            "A. La señal A.",
+            "B. La señal B.",
+            "C. La señal C."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 312,
+        "question": "Determine qué indica la señal que a continuación se presenta:",
+        "options": [
+            "A. A menor cantidad de vehículos, mayor probabilidad de siniestralidad.",
+            "B. Estación ferroviaria.",
+            "C. Circulación exclusiva (ferrocarril)."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 313,
+        "question": "Al visualizar esta señal de prevención, usted sabe que:",
+        "options": [
+            "A. Se advierte la aproximación de una curva con pendiente ascendente.",
+            "B. Se aproxima una curva cerrada.",
+            "C. Se aproxima un camino sinuoso."
+        ],
+        "answer": "B. Se aproxima una curva cerrada.",
+        "image": "images\/senales\/curva-cerrada.png"
+    },
+    {
+        "id": 314,
+        "question": "Determine qué indica la señal que a continuación se presenta:",
+        "options": [
+            "A. Cruce Ferroviario (Más de dos vías).",
+            "B. Estación Ferroviaria.",
+            "C. Atención a Ferrocarril."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 315,
+        "question": "Determine qué indica la señal que a continuación se presenta:",
+        "options": [
+            "A. Paneles de prevención.",
+            "B. Prohibición de circular.",
+            "C. Reducción de velocidad."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 316,
+        "question": "Determine qué indica la señal que a continuación se presenta:",
+        "options": [
+            "A. Panel de Prevención (Objeto Rígido).",
+            "B. Calzada Reducida.",
+            "C. Contramano."
+        ],
+        "answer": "A. Panel de Prevención (Objeto Rígido).",
+        "image": "images\/senales\/prevencion-objeto-rigido.png"
+    },
+    {
+        "id": 317,
+        "question": "Determine qué indica la señal que a continuación se presenta:",
+        "options": [
+            "A. Cruce Ferroviario (por la derecha).",
+            "B. Prohibición de Girar.",
+            "C. Panel de Prevención (Curva)."
+        ],
+        "answer": "C. Panel de Prevención (Curva).",
+        "image": "images\/senales\/panel-prevencion-curva.png"
+    },
+    {
+        "id": 318,
+        "question": "La señal que se muestra es una señal preventiva, de máximo peligro, que anuncia la existencia de un tramo de vía con fuerte pendiente descendente.",
+        "options": [
+            "A. Verdadero.",
+            "B. Falso."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 319,
+        "question": "Frente a esta señal, ¿qué sucede con la prioridad de avance en esa vía?",
+        "options": [
+            "A. Se tiene la prioridad de avance.",
+            "B. Se pierde la prioridad de avance.",
+            "C. Esta señal no es indicativa de prioridad de avance."
+        ],
+        "answer": "B. Se pierde la prioridad de avance.",
+        "image": "images\/senales\/perdida-prioridad.png"
+    },
+    {
+        "id": 320,
+        "question": "¿Qué significa esta señal?",
+        "options": [
+            "A. Indica la prohibición de estacionamiento en el frente de entidades bancarias.",
+            "B. Indica que la vía ante la cual se encuentra tiene sentido de circulación opuesto, y por lo tanto no se puede ingresar.",
+            "C. Indica la prohibición de circulación de vehículos sin permiso de ingreso."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 321,
+        "question": "¿Qué indica esta señal?",
+        "options": [
+            "A. Que existe la opción de doblar hacia la derecha.",
+            "B. Que hay un giro obligatorio hacia la derecha.",
+            "C. Que se aproxima una curva peligrosa con inclinación hacia la derecha."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 322,
+        "question": "La señal representada precede a una intersección con la OBLIGACIÓN de girar a la derecha.",
+        "options": [
+            "A. Verdadero.",
+            "B. Falso."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 323,
+        "question": "¿Qué indica esta señal?",
+        "options": [
+            "A. No avanzar.",
+            "B. Comienzo de doble mano.",
+            "C. Comienzo de sentido único."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 324,
+        "question": "Determine qué indica la señal que a continuación se presenta:",
+        "options": [
+            "A. Sobrepasos por la derecha.",
+            "B. Circulación exclusiva (camión).",
+            "C. Tránsito pesado a la derecha."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 325,
+        "question": "Esta señal vertical reglamentaria indica…",
+        "options": [
+            "A. Que es un carril preferencial para ciclistas.",
+            "B. Que es un carril de uso exclusivo para ciclistas.",
+            "C. Que los ciclistas no pueden circular por este carril."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 326,
+        "question": "¿Qué indica esta señal reglamentaria?",
+        "options": [
+            "A. Que sólo está permitido circular en bicicleta a partir de donde se encuentra la señal.",
+            "B. Indica al ciclista que es obligatorio descender de la bicicleta a partir de donde se encuentra la señal.",
+            "C. Que comienza una ciclovía."
+        ],
+        "answer": "B. Indica al ciclista que es obligatorio descender de la bicicleta a partir de donde se encuentra la señal.",
+        "image": "images\/senales\/ciclista-descender.png"
+    },
+    {
+        "id": 327,
+        "question": "¿Qué indica esta señal reglamentaria?",
+        "options": [
+            "A. Que el vehículo no puede continuar su marcha sin detenerse.",
+            "B. Presencia de reductor de velocidad.",
+            "C. Comienzo de sentido opuesto de circulación."
+        ],
+        "answer": "",
+        "image": ""
+    },
+    {
+        "id": 328,
+        "question": "¿Qué indica esta señal reglamentaria?",
+        "options": [
+            "A. Inicio de calle de convivencia.",
+            "B. Los peatones no deben circular por esa zona.",
+            "C. Los peatones deben circular obligatoriamente por la derecha."
+        ],
+        "answer": "C. Los peatones deben circular obligatoriamente por la derecha.",
+        "image": "images\/senales\/peatones_derecha.png"
+    },
+    {
+        "id": 329,
+        "question": "¿Qué indica esta señal reglamentaria?",
+        "options": [
+            "A. Indica que el carril sobre el que se encuentra la señal, no puede ser utilizado por motocicletas y ciclomotores.",
+            "B. Indica que el carril sobre el que se encuentra la señal, es de uso exclusivo para motocicletas y ciclomotores.",
+            "C. Indica que el carril sobre el que se encuentra la señal, es de uso exclusivo para bicicletas."
+        ],
+        "answer": "B. Indica que el carril sobre el que se encuentra la señal, es de uso exclusivo para motocicletas y ciclomotores.",
+        "image": "images\/senales\/carril-moto.png"
+    },
+    {
+        "id": 330,
+        "question": "¿Qué indica esta señal reglamentaria?",
+        "options": [
+            "A. Que no se puede circular a una velocidad inferior a 35 km\/h en esa vía.",
+            "B. Que la velocidad máxima es de 35 km\/h en esa vía.",
+            "C. Que la velocidad precautoria es de 35 km\/h en esa vía."
+        ],
+        "answer": "A. Que no se puede circular a una velocidad inferior a 35 km\/h en esa vía.",
+        "image": "images\/senales\/velocidad_inferior_35.png"
+    },
+    {
+        "id": 331,
+        "question": "Determine qué indica la señal que a continuación se presenta:",
+        "options": [
+            "A. Prohibición de Girar a la Derecha.",
+            "B. Prohibición de Cambiar de Carril.",
+            "C. Prohibición de Adelantar."
+        ],
+        "answer": "B. Prohibición de Cambiar de Carril.",
+        "image": "images\/senales\/prohibicion-cambiar-carril.png"
+    },
+    {
+        "id": 332,
+        "question": "La señal que se muestra indica un camino sin salida:",
+        "options": [
+            "A. Verdadero.",
+            "B. Falso."
+        ],
+        "answer": "A. Verdadero.",
+        "image": "images\/senales\/camino-sin-salida.png"
+    },
+    {
+        "id": 333,
+        "question": "Indique qué representa la siguiente señal:",
+        "options": [
+            "A. Dirección obligatoria en ambos sentidos.",
+            "B. Dirección permitida en ambos sentidos.",
+            "C. Giros permitidos."
+        ],
+        "answer": "B. Dirección permitida en ambos sentidos.",
+        "image": "images\/senales\/direccion-permitida-ambos-sentidos.png"
+    },
+    {
+        "id": 334,
+        "question": "Determine qué indica la señal que a continuación se presenta:",
+        "options": [
+            "A. Desvío por cambio de sentido de circulación.",
+            "B. Calzada dividida.",
+            "C. Cruce Peligroso."
+        ],
+        "answer": "A. Desvío por cambio de sentido de circulación.",
+        "image": "images\/senales\/desvio-cambio-sentido.png"
+    },
+    {
+        "id": 335,
+        "question": "Determine qué indica la señal que a continuación se presenta:",
+        "options": [
+            "A. Comienzo de autopista.",
+            "B. Comienzo de ruta.",
+            "C. Comienzo de semiautopista."
+        ],
+        "answer": "A. Comienzo de autopista.",
+        "image": "images\/senales\/comienzo-autopista.png"
+    },
+    {
+        "id": 336,
+        "question": "Determine qué indica la señal que a continuación se presenta:",
+        "options": [
+            "A. Fin de semiautopista.",
+            "B. Fin de ruta.",
+            "C. Fin de autopista."
+        ],
+        "answer": "C. Fin de autopista.",
+        "image": "images\/senales\/fin-autopista.png"
+    },
+    {
+        "id": 337,
+        "question": "¿Qué indica esta señal?",
+        "options": [
+            "A. Permitido girar hacia la izquierda.",
+            "B. Dirección obligatoria hacia la izquierda.",
+            "C. Dirección permitida hacia la izquierda."
+        ],
+        "answer": "C. Dirección permitida hacia la izquierda.",
+        "image": "images\/senales\/direccion-permitida-izquierda.png"
+    },
+    {
+        "id": 338,
+        "question": "Esta señal advierte que en el lugar ocurrió un siniestro vial que produjo una víctima fatal.",
+        "options": [
+            "A. Verdadero.",
+            "B. Falso."
+        ],
+        "answer": "A. Verdadero.",
+        "image": "images\/senales\/victima-fatal.png"
+    },
+    {
+        "id": 339,
+        "question": "¿Qué indica esta señal vertical de información?",
+        "options": [
+            "A. Una encrucijada peligrosa.",
+            "B. La existencia de un puesto sanitario o de socorro.",
+            "C. La existencia de un templo religioso."
+        ],
+        "answer": "B. La existencia de un puesto sanitario o de socorro.",
+        "image": "images\/senales\/puesto-sanitario.png"
+    },
+    {
+        "id": 340,
+        "question": "¿A qué punto de referencia hace alusión la señal que a continuación se presenta?",
+        "options": [
+            "A. Servicio mecánico.",
+            "B. Gomería.",
+            "C. Estación de servicio."
+        ],
+        "answer": "B. Gomería.",
+        "image": "images\/senales\/gomeria.png"
+    },
+    {
+        "id": 341,
+        "question": "¿Qué indica esta señal?",
+        "options": [
+            "A. Existencia de un teatro, en las inmediaciones.",
+            "B. Prohibición de estacionar en la puerta de un teatro.",
+            "C. Prohibición de detenerse en la puerta de un teatro."
+        ],
+        "answer": "A. Existencia de un teatro, en las inmediaciones.",
+        "image": "images\/senales\/existencia-teatro.png"
+    },
+    {
+        "id": 342,
+        "question": "¿Qué significa esta señal?",
+        "options": [
+            "A. Prohibición de estacionar en la entrada de terminal de ómnibus.",
+            "B. Existencia de terminal de ómnibus, en las inmediaciones.",
+            "C. Prohibición de detenerse en la entrada de terminal de ómnibus."
+        ],
+        "answer": "B. Existencia de terminal de ómnibus, en las inmediaciones.",
+        "image": "images\/senales\/existencia-terminal-omnibus.png"
+    },
+    {
+        "id": 343,
+        "question": "¿Qué indica esta señal?",
+        "options": [
+            "A. Prohibición de detenerse en las inmediaciones a la plaza.",
+            "B. Prohibición de estacionar en las inmediaciones a la plaza.",
+            "C. Existencia de una plaza, en las inmediaciones."
+        ],
+        "answer": "C. Existencia de una plaza, en las inmediaciones.",
+        "image": "images\/senales\/existencia-plaza.png"
+    },
+    {
+        "id": 344,
+        "question": "¿Qué indica esta señal?",
+        "options": [
+            "A. Se encuentra permitido detenerse en esa vía.",
+            "B. Existencia de un estacionamiento vehicular, en las inmediaciones.",
+            "C. Se encuentra permitido estacionar en esa vía."
+        ],
+        "answer": "B. Existencia de un estacionamiento vehicular, en las inmediaciones.",
+        "image": "images\/senales\/existencia-estacionamiento.png"
+    },
+    {
+        "id": 345,
+        "question": "¿Cuál de la tres señales indica que la ruta es provincial?",
+        "options": [
+            "A. La señal A.",
+            "B. La señal B.",
+            "C. La señal C."
+        ],
+        "answer": "C. La señal C.",
+        "image": "images\/senales\/ruta-provincial-c.png"
+    },
+    {
+        "id": 346,
+        "question": "Indique qué significa esta señal:",
+        "options": [
+            "A. Ruta Nacional N°5.",
+            "B. Ruta Provincial N°5.",
+            "C. Ruta Panamericana N°5."
+        ],
+        "answer": "B. Ruta Provincial N°5.",
+        "image": "images\/senales\/ruta-provincial.png"
+    },
+    {
+        "id": 347,
+        "question": "Indique qué significa esta señal:",
+        "options": [
+            "A. Ruta Nacional N°3.",
+            "B. Ruta Provincial N°3.",
+            "C. Ruta Panamericana N°3."
+        ],
+        "answer": "A. Ruta Nacional N°3.",
+        "image": "images\/senales\/ruta-nacional.png"
+    },
+    {
+        "id": 348,
+        "question": "¿Qué significa esta señal?",
+        "options": [
+            "A. Indica la prohibición de estacionamiento en el frente de entidades bancarias.",
+            "B. Indica que la vía ante la cual se encuentra tiene sentido de circulación opuesto, y por lo tanto no se puede ingresar.",
+            "C. Indica la prohibición de circulación de vehículos sin permiso de ingreso."
+        ],
+        "answer": "",
+        "image": "images\/imagen-498.png"
+    },
+    {
+        "id": 349,
+        "question": "¿Qué indica esta señal?",
+        "options": [
+            "A. Que existe la opción de doblar hacia la derecha.",
+            "B. Que hay un giro obligatorio hacia la derecha.",
+            "C. Que se aproxima una curva peligrosa con inclinación hacia la derecha."
+        ],
+        "answer": "",
+        "image": "images\/imagen-498.png"
+    },
+    {
+        "id": 350,
+        "question": "La señal representada precede a una intersección con la OBLIGACIÓN de girar a la derecha.",
+        "options": [
+            "A. Verdadero.",
+            "B. Falso."
+        ],
+        "answer": "",
+        "image": "images\/imagen-498.png"
+    },
+    {
+        "id": 351,
+        "question": "¿Qué indica esta señal?",
+        "options": [
+            "A. No avanzar.",
+            "B. Comienzo de doble mano.",
+            "C. Comienzo de sentido único."
+        ],
+        "answer": "",
+        "image": "images\/imagen-498.png"
+    },
+    {
+        "id": 352,
+        "question": "Determine qué indica la señal que a continuación se presenta:",
+        "options": [
+            "A. Sobrepasos por la derecha.",
+            "B. Circulación exclusiva (camión).",
+            "C. Tránsito pesado a la derecha."
+        ],
+        "answer": "",
+        "image": "images\/imagen-498.png"
+    },
+    {
+        "id": 353,
+        "question": "Esta señal vertical reglamentaria indica…",
+        "options": [
+            "A. Que es un carril preferencial para ciclistas.",
+            "B. Que es un carril de uso exclusivo para ciclistas.",
+            "C. Que los ciclistas no pueden circular por este carril."
+        ],
+        "answer": "",
+        "image": "images\/imagen-498.png"
+    },
+    {
+        "id": 354,
+        "question": "¿Qué indica esta señal reglamentaria?",
+        "options": [
+            "A. Que sólo está permitido circular en bicicleta a partir de donde se encuentra la señal.",
+            "B. Indica al ciclista que es obligatorio descender ",
+            "e la bicicleta a partir de donde se encuentra la"
+        ],
+        "answer": "",
+        "image": "images\/imagen-498.png"
+    },
+    {
+        "id": 355,
+        "question": "¿Qué indica esta señal reglamentaria?",
+        "options": [
+            "A. Que el vehículo no puede continuar su marcha sin detenerse.",
+            "B. Presencia de reductor de velocidad.",
+            "C. Comienzo de sentido opuesto de circulación."
+        ],
+        "answer": "",
+        "image": "images\/imagen-498.png"
+    },
+    {
+        "id": 356,
+        "question": "¿Qué indica esta señal reglamentaria?",
+        "options": [
+            "A. Inicio de calle de convivencia.",
+            "B. Los peatones no deben circular por esa zona.",
+            "C. Los peatones deben circular obligatoriamente por la derecha."
+        ],
+        "answer": "",
+        "image": "images\/imagen-498.png"
+    },
+    {
+        "id": 357,
+        "question": "¿Qué indica esta señal reglamentaria?",
+        "options": [
+            "A. Indica que el carril sobre el que se encuentra la señal, no puede ser utilizado por motocicletas y ciclomotores.",
+            "B. Indica que el carril sobre el que se encuentra la señal, es de uso exclusivo para motocicletas y ciclomotores.",
+            "C. Indica que el carril sobre el que se encuentra la señal, es de uso exclusivo para bicicletas."
+        ],
+        "answer": "",
+        "image": "images\/imagen-498.png"
+    },
+    {
+        "id": 358,
+        "question": "¿Qué indica esta señal reglamentaria?",
+        "options": [
+            "A. Que no se puede circular a una velocidad inferior a 35 km\/h en esa vía.",
+            "B. Que la velocidad máxima es de 35 km\/h en esa vía.",
+            "C. Que la velocidad precautoria es de 35 km\/h en esa vía."
+        ],
+        "answer": "",
+        "image": "images\/imagen-498.png"
+    },
+    {
+        "id": 359,
+        "question": "Determine qué indica la señal que a continuación se presenta:",
+        "options": [],
+        "answer": "",
+        "image": "images\/imagen-498.png"
+    },
+    {
+        "id": 360,
+        "question": "¿Qué indica esta señal reglamentaria?",
+        "options": [
+            "A. Que no se puede circular a una velocidad inferior a 35 km\/h en esa vía.",
+            "B. Que la velocidad máxima es de 35 km\/h en esa vía.",
+            "C. Que la velocidad precautoria es de 35 km\/h en esa vía."
+        ],
+        "answer": "",
+        "image": "images\/imagen-498.png"
+    },
+    {
+        "id": 361,
+        "question": "Determine qué indica la señal que a continuación se presenta:",
+        "options": [
+            "A. Prohibición de Girar a la Derecha.",
+            "B. Prohibición de Cambiar de Carril.",
+            "C. Prohibición de Adelantar."
+        ],
+        "answer": "B. Prohibición de Cambiar de Carril.",
+        "image": "images\/imagen-498.png"
+    },
+    {
+        "id": 362,
+        "question": "La señal que se muestra indica un camino sin salida:",
+        "options": [
+            "A. Verdadero.",
+            "B. Falso."
+        ],
+        "answer": "",
+        "image": "images\/imagen-498.png"
+    },
+    {
+        "id": 363,
+        "question": "Indique qué representa la siguiente señal:",
+        "options": [
+            "A. Dirección obligatoria en ambos sentidos.",
+            "B. Dirección permitida en ambos sentidos.",
+            "C. Giros permitidos."
+        ],
+        "answer": "",
+        "image": "images\/imagen-498.png"
+    },
+    {
+        "id": 364,
+        "question": "¿Se puede circular en bicicleta por esta vía?",
+        "options": [
+            "A. Sí, siempre que se mantenga en el carril derecho.",
+            "B. No, está prohibido.",
+            "C. Sí, mientras se respete la velocidad mínima de la arteria."
+        ],
+        "answer": "B. No, está prohibido.",
+        "image": "https:\/\/www.argentina.gob.ar\/sites\/default\/files\/2023-10\/circular_bicicleta.jpg"
+    },
+    {
+        "id": 365,
+        "question": "¿Qué se debe evitar al circular en bicicleta?",
+        "options": [
+            "A. Usar auriculares y dispositivos electrónicos, que afecten la concentración.",
+            "B. Usar ropa oscura y suelta.",
+            "C. Ambas respuestas, A y B, son correctas."
+        ],
+        "answer": "C. Ambas respuestas, A y B, son correctas.",
+        "image": "https:\/\/www.argentina.gob.ar\/sites\/default\/files\/2023-10\/evitar_circular_bicicleta.jpg"
+    },
+    {
+        "id": 366,
+        "question": "¿Está permitido llevar carga en una bicicleta?",
+        "options": [
+            "A. Sí, lo único que se debe tener en cuenta es que no comprometa la visibilidad.",
+            "B. No, está prohibido ya que puede desestabilizar la bicicleta.",
+            "C. Sí, debe estar firmemente asegurada, permitiendo maniobrar y no perder la estabilidad."
+        ],
+        "answer": "C. Sí, debe estar firmemente asegurada, permitiendo maniobrar y no perder la estabilidad.",
+        "image": "https:\/\/www.argentina.gob.ar\/sites\/default\/files\/2023-10\/carga_bicicleta.jpg"
+    },
+    {
+        "id": 367,
+        "question": "El ciclista, ¿tiene permitido llevar un pasajero?",
+        "options": [
+            "A. Sí, únicamente si no compromete la visibilidad.",
+            "B. Sí, mientras que esté ubicado en un asiento adicional detrás del conductor.",
+            "C. Ambas respuestas, A y B, son incorrectas."
+        ],
+        "answer": "B. Sí, mientras que esté ubicado en un asiento adicional detrás del conductor.",
+        "image": ""
+    },
+    {
+        "id": 368,
+        "question": "¿Está permitido estacionar una bicicleta en este lugar?",
+        "options": [
+            "A. No, los estacionamientos son exclusivos para usuarios de autos y motos.",
+            "B. Sólo en algunos estacionamientos está permitido.",
+            "C. Sí, los estacionamientos están obligados a destinar un espacio para bicicletas."
+        ],
+        "answer": "C. Sí, los estacionamientos están obligados a destinar un espacio para bicicletas.",
+        "image": "images\/estacionamiento_bicicleta.png"
+    },
+    {
+        "id": 369,
+        "question": "Un menor de 12 años puede circular en bicicleta por…",
+        "options": [
+            "A. La calle, acompañado de un adulto mayor de 18 años.",
+            "B. Por la vereda, a la menor velocidad posible.",
+            "C. Ambas respuestas, A y B, son correctas."
+        ],
+        "answer": "C. Ambas respuestas, A y B, son correctas.",
+        "image": "https:\/\/www.argentina.gob.ar\/sites\/default\/files\/2023-10\/menor_bicicleta.jpg"
+    },
+    {
+        "id": 370,
+        "question": "¿Cuál es la velocidad máxima permitida para circular con una bicicleta con asistencia eléctrica?",
+        "options": [
+            "A. La velocidad máxima permitida en la vía donde se encuentra la ciclovía.",
+            "B. 25 km\/h.",
+            "C. 30 km\/h."
+        ],
+        "answer": "B. 25 km\/h.",
+        "image": "https:\/\/www.argentina.gob.ar\/sites\/default\/files\/2023-10\/velocidad_bicicleta.jpg"
+    },
+    {
+        "id": 371,
+        "question": "¿Qué distancia lateral debe dejar respecto de este ciclista en caso de querer adelantarlo?",
+        "options": [
+            "A. Al menos, un metro y medio.",
+            "B. Al menos, medio metro.",
+            "C. Lo suficiente para no tocarlo."
+        ],
+        "answer": "A. Al menos, un metro y medio.",
+        "image": "images\/distancia_ciclista.jpg"
+    },
+    {
+        "id": 372,
+        "question": "¿Por dónde deben circular los ciclistas en esta calle?",
+        "options": [
+            "A. No pueden hacerlo. Únicamente deben circular por ciclovías o bicisendas y los menores de 12 años por la vereda.",
+            "B. Cerca del borde derecho de la calzada.",
+            "C. Cerca del borde izquierdo de la calzada."
+        ],
+        "answer": "B. Cerca del borde derecho de la calzada.",
+        "image": "images\/ciclistas-calle.png"
+    },
+    {
+        "id": 373,
+        "question": "¿Por qué sector de una calle sin demarcación deben circular los ciclistas cuando no existen ciclovías o bicisendas?",
+        "options": [
+            "A. Cerca del borde derecho de la calzada.",
+            "B. Cerca del borde izquierdo de la calzada.",
+            "C. No pueden circular. Únicamente pueden hacerlo por ciclovías o bicisendas y los menores de 12 años por la vereda."
+        ],
+        "answer": "A. Cerca del borde derecho de la calzada.",
+        "image": "https:\/\/www.argentina.gob.ar\/sites\/default\/files\/2023-10\/ciclistas_sin_demarcacion.jpg"
+    },
+    {
+        "id": 374,
+        "question": "¿Por dónde tienen permitida la circulación los ciclistas mayores de 12 años?",
+        "options": [
+            "A. Por bicisendas y ciclovías, en aquellos tramos de arterias donde estén presentes.",
+            "B. En aquellas vías sin ciclovías deben circular por el sector derecho de la calzada, a excepción de autopistas y otras vías rápidas, donde se encuentra prohibida su circulación.",
+            "C. Ambas respuestas, la A y la B, son correctas."
+        ],
+        "answer": "C. Ambas respuestas, la A y la B, son correctas.",
+        "image": ""
+    },
+    {
+        "id": 375,
+        "question": "¿Qué indica esta seña?",
+        "options": [
+            "A. Giro a la izquierda.",
+            "B. Adelantamiento por la izquierda.",
+            "C. Detenerse."
+        ],
+        "answer": "A. Giro a la izquierda.",
+        "image": "images\/giro_izquierda.png"
+    },
+    {
+        "id": 376,
+        "question": "¿Qué indica esta seña?",
+        "options": [
+            "A. Adelantamiento por la derecha.",
+            "B. Giro a la derecha.",
+            "C. Detenerse."
+        ],
+        "answer": "B. Giro a la derecha.",
+        "image": "https:\/\/www.argentina.gob.ar\/sites\/default\/files\/2023-10\/giro_derecha.jpg"
+    },
+    {
+        "id": 377,
+        "question": "¿Qué indica esta seña?",
+        "options": [
+            "A. Giro a la izquierda.",
+            "B. Adelantamiento por la izquierda.",
+            "C. Detenerse."
+        ],
+        "answer": "C. Detenerse.",
+        "image": "https:\/\/www.argentina.gob.ar\/sites\/default\/files\/2023-10\/detenerse.jpg"
+    },
+    {
+        "id": 378,
+        "question": "Determine qué indica la señal que a continuación se presenta:",
+        "options": [
+            "A. Desvío por cambio de sentido de circulación.",
+            "B. Calzada dividida.",
+            "C. Cruce Peligroso."
+        ],
+        "answer": "A. Desvío por cambio de sentido de circulación.",
+        "image": "images\/senales\/desvio-cambio-sentido.png"
+    },
+    {
+        "id": 379,
+        "question": "Determine qué indica la señal que a continuación se presenta:",
+        "options": [
+            "A. Comienzo de autopista.",
+            "B. Comienzo de ruta.",
+            "C. Comienzo de semiautopista."
+        ],
+        "answer": "A. Comienzo de autopista.",
+        "image": "images\/imagen-498.png"
+    },
+    {
+        "id": 380,
+        "question": "Determine qué indica la señal que a continuación se presenta:",
+        "options": [
+            "A. Fin de semiautopista.",
+            "B. Fin de ruta.",
+            "C. Fin de autopista."
+        ],
+        "answer": "C. Fin de autopista.",
+        "image": "images\/imagen-499.png"
+    },
+    {
+        "id": 381,
+        "question": "¿Qué indica esta señal?",
+        "options": [
+            "A. Permitido girar hacia la izquierda.",
+            "B. Dirección obligatoria hacia la izquierda.",
+            "C. Dirección permitida hacia la izquierda."
+        ],
+        "answer": "C. Dirección permitida hacia la izquierda.",
+        "image": "images\/imagen-500.png"
+    },
+    {
+        "id": 382,
+        "question": "Esta señal advierte que en el lugar ocurrió un siniestro vial que produjo una víctima fatal.",
+        "options": [
+            "A. Verdadero.",
+            "B. Falso."
+        ],
+        "answer": "A. Verdadero.",
+        "image": "images\/imagen-497.png"
+    },
+    {
+        "id": 383,
+        "question": "¿Qué indica esta señal vertical de información?",
+        "options": [
+            "A. Una encrucijada peligrosa.",
+            "B. La existencia de un puesto sanitario o de socorro.",
+            "C. La existencia de un templo religioso."
+        ],
+        "answer": "B. La existencia de un puesto sanitario o de socorro.",
+        "image": "images\/imagen-498.png"
+    },
+    {
+        "id": 384,
+        "question": "¿A qué punto de referencia hace alusión la señal que a continuación se presenta?",
+        "options": [
+            "A. Servicio mecánico.",
+            "B. Gomería.",
+            "C. Estación de servicio."
+        ],
+        "answer": "B. Gomería.",
+        "image": "images\/imagen-499.png"
+    },
+    {
+        "id": 385,
+        "question": "¿Qué indica esta señal?",
+        "options": [
+            "A. Existencia de un teatro, en las inmediaciones.",
+            "B. Prohibición de estacionar en la puerta de un teatro.",
+            "C. Prohibición de detenerse en la puerta de un teatro."
+        ],
+        "answer": "A. Existencia de un teatro, en las inmediaciones.",
+        "image": "images\/imagen-500.png"
+    },
+    {
+        "id": 386,
+        "question": "¿Qué significa esta señal?",
+        "options": [
+            "A. Prohibición de estacionar en la entrada de terminal de ómnibus.",
+            "B. Existencia de terminal de ómnibus, en las inmediaciones.",
+            "C. Prohibición de detenerse en la entrada de terminal de ómnibus."
+        ],
+        "answer": "B. Existencia de terminal de ómnibus, en las inmediaciones.",
+        "image": "images\/imagen-1.png"
+    },
+    {
+        "id": 387,
+        "question": "¿Qué indica esta señal?",
+        "options": [
+            "A. Prohibición de detenerse en las inmediaciones a la plaza.",
+            "B. Prohibición de estacionar en las inmediaciones a la plaza.",
+            "C. Existencia de una plaza, en las inmediaciones."
+        ],
+        "answer": "C. Existencia de una plaza, en las inmediaciones.",
+        "image": "images\/imagen-2.png"
+    },
+    {
+        "id": 388,
+        "question": "¿Qué indica esta señal?",
+        "options": [
+            "A. Se encuentra permitido detenerse en esa vía.",
+            "B. Existencia de un estacionamiento vehicular, en las inmediaciones.",
+            "C. Se encuentra permitido estacionar en esa vía."
+        ],
+        "answer": "B. Existencia de un estacionamiento vehicular, en las inmediaciones.",
+        "image": "images\/imagen-497.png"
+    },
+    {
+        "id": 389,
+        "question": "¿Cuál de la tres señales indica que la ruta es provincial?",
+        "options": [
+            "A. La señal A.",
+            "B. La señal B.",
+            "C. La señal C."
+        ],
+        "answer": "C. La señal C.",
+        "image": "images\/imagen-498.png"
+    },
+    {
+        "id": 390,
+        "question": "Indique qué significa esta señal:",
+        "options": [
+            "A. Ruta Nacional N°5.",
+            "B. Ruta Provincial N°5.",
+            "C. Ruta Panamericana N°5."
+        ],
+        "answer": "B. Ruta Provincial N°5.",
+        "image": "images\/imagen-499.png"
+    },
+    {
+        "id": 391,
+        "question": "Indique qué significa esta señal:",
+        "options": [
+            "A. Ruta Nacional N°3.",
+            "B. Ruta Provincial N°3.",
+            "C. Ruta Panamericana N°3."
+        ],
+        "answer": "A. Ruta Nacional N°3.",
+        "image": "images\/imagen-500.png"
+    }
+]

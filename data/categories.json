@@ -1,0 +1,37 @@
+[
+    {
+        "id": 1,
+        "categoria": "A",
+        "descripcion": "Motocicletas"
+    },
+    {
+        "id": 2,
+        "categoria": "B",
+        "descripcion": "Vehículos"
+    },
+    {
+        "id": 3,
+        "categoria": "C",
+        "descripcion": "Camiones"
+    },
+    {
+        "id": 4,
+        "categoria": "D",
+        "descripcion": "Vehículos para transportar pasajeros"
+    },
+    {
+        "id": 5,
+        "categoria": "E",
+        "descripcion": "Camiones con acoplado"
+    },
+    {
+        "id": 6,
+        "categoria": "F",
+        "descripcion": "Adaptados"
+    },
+    {
+        "id": 7,
+        "categoria": "G",
+        "descripcion": "Maquinaria agrícola"
+    }
+]

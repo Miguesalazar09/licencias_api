@@ -1,0 +1,93 @@
+[
+    {
+        "id": 1,
+        "categoria": "A1",
+        "descripcion": "Motocicletas hasta 125cc y 11kW",
+        "edad_minima": 16,
+        "vigencia_años": 5
+    },
+    {
+        "id": 2,
+        "categoria": "A2",
+        "descripcion": "Motocicletas hasta 35kW",
+        "edad_minima": 18,
+        "vigencia_años": 5
+    },
+    {
+        "id": 3,
+        "categoria": "A",
+        "descripcion": "Motocicletas sin restricción de potencia",
+        "edad_minima": 20,
+        "vigencia_años": 5
+    },
+    {
+        "id": 4,
+        "categoria": "B",
+        "descripcion": "Vehículos hasta 3500kg y hasta 8 pasajeros",
+        "edad_minima": 18,
+        "vigencia_años": 10
+    },
+    {
+        "id": 5,
+        "categoria": "C1",
+        "descripcion": "Vehículos de carga entre 3500kg y 7500kg",
+        "edad_minima": 18,
+        "vigencia_años": 5
+    },
+    {
+        "id": 6,
+        "categoria": "C",
+        "descripcion": "Vehículos de carga de más de 7500kg",
+        "edad_minima": 21,
+        "vigencia_años": 5
+    },
+    {
+        "id": 7,
+        "categoria": "D1",
+        "descripcion": "Vehículos de pasajeros entre 9 y 16 asientos",
+        "edad_minima": 21,
+        "vigencia_años": 5
+    },
+    {
+        "id": 8,
+        "categoria": "D",
+        "descripcion": "Vehículos de pasajeros de más de 16 asientos",
+        "edad_minima": 24,
+        "vigencia_años": 5
+    },
+    {
+        "id": 9,
+        "categoria": "BE",
+        "descripcion": "Vehículos B con remolque de más de 750kg",
+        "edad_minima": 18,
+        "vigencia_años": 10
+    },
+    {
+        "id": 10,
+        "categoria": "C1E",
+        "descripcion": "Vehículos C1 con remolque de más de 750kg",
+        "edad_minima": 18,
+        "vigencia_años": 5
+    },
+    {
+        "id": 11,
+        "categoria": "CE",
+        "descripcion": "Vehículos C con remolque de más de 750kg",
+        "edad_minima": 21,
+        "vigencia_años": 5
+    },
+    {
+        "id": 12,
+        "categoria": "D1E",
+        "descripcion": "Vehículos D1 con remolque de más de 750kg",
+        "edad_minima": 21,
+        "vigencia_años": 5
+    },
+    {
+        "id": 13,
+        "categoria": "DE",
+        "descripcion": "Vehículos D con remolque de más de 750kg",
+        "edad_minima": 24,
+        "vigencia_años": 5
+    }
+]

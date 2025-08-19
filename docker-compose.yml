@@ -1,0 +1,36 @@
+services:
+  licencias-api:
+    build: .
+    container_name: licencias_api_container
+    ports:
+      - "8081:80"
+    volumes:
+      - ./data:/var/www/html/data
+      - ./public:/var/www/html/public
+      - ./src:/var/www/html/src
+    environment:
+      - APACHE_DOCUMENT_ROOT=/var/www/html/public
+      - REDIS_HOST=redis          # agregamos variable de entorno para usar desde PHP
+      - REDIS_PORT=6379
+    restart: unless-stopped
+    networks:
+      - licencias-network
+    depends_on:
+      - redis                   # aseguramos que redis se levante antes
+
+  redis:
+    image: redis:7.0
+    container_name: redis_container
+    ports:
+      - "6380:6379"
+    volumes:
+      - redis-data:/data
+    networks:
+      - licencias-network
+
+volumes:
+  redis-data:
+
+networks:
+  licencias-network:
+    driver: bridge
