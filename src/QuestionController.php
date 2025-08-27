@@ -3,9 +3,9 @@
 class QuestionController {
     private $categoriesFile = __DIR__ . '/../data/categories.json';
     private $categoryFiles = [
-        3 => __DIR__ . '/../data/questions_a.json',
-        4 => __DIR__ . '/../data/questions_b.json',
-        5 => __DIR__ . '/../data/questions_c.json',
+        1 => __DIR__ . '/../data/questions_a.json',
+        2 => __DIR__ . '/../data/questions_b.json',
+        3 => __DIR__ . '/../data/questions_c.json',
         // Solo agregas aquí nuevas categorías
     ];
     
@@ -24,9 +24,9 @@ class QuestionController {
             $categoryId = $queryParams['categoryId'];
             $userToken = $request->getHeaderLine('Authorization');
 
-            if (!$userToken) {
-                throw new Exception('Token de usuario requerido');
-            }
+            // if (!$userToken) {
+            //     throw new Exception('Token de usuario requerido');
+            // }
             if (!isset($categoryId) || empty($categoryId)) {
                 throw new Exception('La categoría es requerida');
             }

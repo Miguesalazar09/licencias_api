@@ -181,7 +181,7 @@
             "C. Forma de trasladarnos de manera rápida, segura y ordenada; haciendo hincapié en los peatones y ciclistas y contribuyendo a una mejor calidad ambiental."
         ],
         "answer": "C. Forma de trasladarnos de manera rápida, segura y ordenada; haciendo hincapié en los peatones y ciclistas y contribuyendo a una mejor calidad ambiental.",
-        "image": "https:\/\/www.argentina.gob.ar\/sites\/default\/files\/2023-10\/movilidad_sustentable.jpg"
+        "image": ""
     },
     {
         "id": 18,
@@ -236,7 +236,7 @@
             "C. A menor cantidad de vehículos, menor probabilidad de siniestralidad."
         ],
         "answer": "C. A menor cantidad de vehículos, menor probabilidad de siniestralidad.",
-        "image": ""
+        "image": "images\/"
     },
     {
         "id": 23,
@@ -247,7 +247,7 @@
             "C. Peatón - Ciclista - Colectivo - Moto - Taxi\/Automóvil - Camión."
         ],
         "answer": "B. Peatón - Ciclista - Moto - Colectivo - Taxi\/Automóvil - Camión.",
-        "image": "https:\/\/www.argentina.gob.ar\/sites\/default\/files\/2023-10\/usuarios_via.jpg"
+        "image": "images\/usuarios_via.jpg"
     },
     {
         "id": 24,
@@ -269,7 +269,7 @@
             "C. Sí, ya que tiene las medidas de seguridad necesarias y el uso de los auriculares permite mejorar la calidad del viaje."
         ],
         "answer": "B. No, ya que utilizar auriculares es un factor de distracción que impide conectarse con lo que sucede alrededor.",
-        "image": "https:\/\/www.argentina.gob.ar\/sites\/default\/files\/2023-10\/auriculares.jpg"
+        "image": "images\/bici-auriculares.png"
     },
     {
         "id": 26,

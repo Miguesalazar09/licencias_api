@@ -1,37 +1,37 @@
 [
     {
         "id": 1,
-        "categoria": "A",
-        "descripcion": "Motocicletas"
+        "category": "A",
+        "description": "Motocicletas"
     },
     {
         "id": 2,
-        "categoria": "B",
-        "descripcion": "Vehículos"
+        "category": "B",
+        "description": "Vehículos"
     },
     {
         "id": 3,
-        "categoria": "C",
-        "descripcion": "Camiones"
+        "category": "C",
+        "description": "Camiones"
     },
     {
         "id": 4,
-        "categoria": "D",
-        "descripcion": "Vehículos para transportar pasajeros"
+        "category": "D",
+        "description": "Vehículos para transportar pasajeros"
     },
     {
         "id": 5,
-        "categoria": "E",
-        "descripcion": "Camiones con acoplado"
+        "category": "E",
+        "description": "Camiones con acoplado"
     },
     {
         "id": 6,
-        "categoria": "F",
-        "descripcion": "Adaptados"
+        "category": "F",
+        "description": "Adaptados"
     },
     {
         "id": 7,
-        "categoria": "G",
-        "descripcion": "Maquinaria agrícola"
+        "category": "G",
+        "description": "Maquinaria agrícola"
     }
 ]
